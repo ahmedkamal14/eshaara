@@ -141,7 +141,6 @@ async function main() {
     console.error("مش لاقي Chrome. حدد CHROME_PATH.");
     process.exit(1);
   }
-  await fsp.rm(SHOTS, { recursive: true, force: true });
   await fsp.mkdir(SHOTS, { recursive: true });
   await fsp.rm(PROFILE, { recursive: true, force: true });
 

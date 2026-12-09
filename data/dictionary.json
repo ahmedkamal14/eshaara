@@ -1,5 +1,19 @@
 [
   {
+    "id": "sign-hamza",
+    "word": "همزة",
+    "category": "alphabet",
+    "meaning": "حرف الهمزة، أول حرف في ترتيب الأبجدية، وبيتكتب لوحده أو على حرف تاني.",
+    "usage": "في تهجئة اسم «آمنة»، أول حرف همزة على ألف.",
+    "aliases": [
+      "ء",
+      "الهمزة"
+    ],
+    "related": [
+      "sign-alif"
+    ]
+  },
+  {
     "id": "sign-alif",
     "word": "ألف",
     "category": "alphabet",
@@ -84,55 +98,48 @@
     ]
   },
   {
-    "id": "sign-seen",
-    "word": "سين",
+    "id": "sign-kha",
+    "word": "خاء",
     "category": "alphabet",
-    "meaning": "حرف السين. بيتلخبط مع الشين في السرعة، والوقفة بتحل الفرق.",
-    "usage": "تهجئة «سلمى» بتبدأ بالسين.",
+    "meaning": "الحرف السابع في الأبجدية العربية، وصوته من أقصى الحلق.",
+    "usage": "في تهجئة اسم «خالد»، أول حرف خاء.",
     "aliases": [
-      "س"
+      "خ",
+      "الخاء"
     ],
     "related": [
-      "sign-sheen"
+      "sign-haa",
+      "sign-jeem"
     ]
   },
   {
-    "id": "sign-sheen",
-    "word": "شين",
+    "id": "sign-dal",
+    "word": "دال",
     "category": "alphabet",
-    "meaning": "حرف الشين. قريب من السين، والتهجئة الواضحة بتفرق بينهم.",
-    "usage": "تهجئة «شريف» بتبدأ بالشين.",
+    "meaning": "الحرف الثامن في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «داليا»، أول حرف دال.",
     "aliases": [
-      "ش"
+      "د",
+      "الدال"
     ],
     "related": [
-      "sign-seen"
+      "sign-dhal",
+      "sign-ta"
     ]
   },
   {
-    "id": "sign-meem",
-    "word": "ميم",
+    "id": "sign-dhal",
+    "word": "ذال",
     "category": "alphabet",
-    "meaning": "حرف الميم. من أكتر الحروف استخدامًا في الأسماء.",
-    "usage": "تهجئة «محمد» بتبدأ بالميم.",
+    "meaning": "الحرف التاسع في الأبجدية العربية، زي الثاء بس بصوت أغلظ.",
+    "usage": "في تهجئة كلمة «ذكرى»، أول حرف ذال.",
     "aliases": [
-      "م"
+      "ذ",
+      "الذال"
     ],
     "related": [
-      "sign-noon"
-    ]
-  },
-  {
-    "id": "sign-noon",
-    "word": "نون",
-    "category": "alphabet",
-    "meaning": "حرف النون. بيتكرر في الأسماء وفي نهاية الكلمات.",
-    "usage": "تهجئة «نور» بتبدأ بالنون.",
-    "aliases": [
-      "ن"
-    ],
-    "related": [
-      "sign-meem"
+      "sign-dal",
+      "sign-tha"
     ]
   },
   {
@@ -1552,6 +1559,836 @@
     "related": [
       "sign-ten",
       "sign-money"
+    ]
+  },
+  {
+    "id": "sign-ra",
+    "word": "راء",
+    "category": "alphabet",
+    "meaning": "الحرف العاشر في الأبجدية العربية، وبيتكرر كتير في الأسماء المصرية.",
+    "usage": "في تهجئة اسم «رمضان»، أول حرف راء.",
+    "aliases": [
+      "ر",
+      "الراء"
+    ],
+    "related": [
+      "sign-zay"
+    ]
+  },
+  {
+    "id": "sign-zay",
+    "word": "زاي",
+    "category": "alphabet",
+    "meaning": "الحرف الحادي عشر في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «زياد»، أول حرف زاي.",
+    "aliases": [
+      "ز",
+      "الزاي"
+    ],
+    "related": [
+      "sign-ra",
+      "sign-seen"
+    ]
+  },
+  {
+    "id": "sign-seen",
+    "word": "سين",
+    "category": "alphabet",
+    "meaning": "حرف السين. بيتلخبط مع الشين في السرعة، والوقفة بتحل الفرق.",
+    "usage": "تهجئة «سلمى» بتبدأ بالسين.",
+    "aliases": [
+      "س"
+    ],
+    "related": [
+      "sign-sheen"
+    ]
+  },
+  {
+    "id": "sign-sheen",
+    "word": "شين",
+    "category": "alphabet",
+    "meaning": "حرف الشين. قريب من السين، والتهجئة الواضحة بتفرق بينهم.",
+    "usage": "تهجئة «شريف» بتبدأ بالشين.",
+    "aliases": [
+      "ش"
+    ],
+    "related": [
+      "sign-seen"
+    ]
+  },
+  {
+    "id": "sign-sawd",
+    "word": "صاد",
+    "category": "alphabet",
+    "meaning": "الحرف الرابع عشر في الأبجدية العربية، وبيتنطق مفخّم.",
+    "usage": "في تهجئة اسم «صفاء»، أول حرف صاد.",
+    "aliases": [
+      "ص",
+      "الصاد"
+    ],
+    "related": [
+      "sign-seen",
+      "sign-dad"
+    ]
+  },
+  {
+    "id": "sign-dad",
+    "word": "ضاد",
+    "category": "alphabet",
+    "meaning": "الحرف الخمستاشر في الأبجدية العربية، والحرف اللي بيميّز العربية عن غيرها.",
+    "usage": "في تهجئة اسم «ضحى»، أول حرف ضاد.",
+    "aliases": [
+      "ض",
+      "الضاد"
+    ],
+    "related": [
+      "sign-sawd",
+      "sign-taa"
+    ]
+  },
+  {
+    "id": "sign-taa",
+    "word": "طاء",
+    "category": "alphabet",
+    "meaning": "الحرف الستاشر في الأبجدية العربية، وهو تاء مفخّمة.",
+    "usage": "في تهجئة اسم «طارق»، أول حرف طاء.",
+    "aliases": [
+      "ط",
+      "الطاء"
+    ],
+    "related": [
+      "sign-ta",
+      "sign-dad"
+    ]
+  },
+  {
+    "id": "sign-dhaa",
+    "word": "ظاء",
+    "category": "alphabet",
+    "meaning": "الحرف السبعتاشر في الأبجدية العربية، وهو ذال مفخّمة.",
+    "usage": "في تهجئة كلمة «ظريف»، أول حرف ظاء.",
+    "aliases": [
+      "ظ",
+      "الظاء"
+    ],
+    "related": [
+      "sign-dhal",
+      "sign-taa"
+    ]
+  },
+  {
+    "id": "sign-ain",
+    "word": "عين",
+    "category": "alphabet",
+    "meaning": "الحرف التمنتاشر في الأبجدية العربية، وصوته من وسط الحلق.",
+    "usage": "في تهجئة اسم «عمرو»، أول حرف عين.",
+    "aliases": [
+      "ع",
+      "العين"
+    ],
+    "related": [
+      "sign-ghain",
+      "sign-haa"
+    ]
+  },
+  {
+    "id": "sign-ghain",
+    "word": "غين",
+    "category": "alphabet",
+    "meaning": "الحرف التسعتاشر في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «غادة»، أول حرف غين.",
+    "aliases": [
+      "غ",
+      "الغين"
+    ],
+    "related": [
+      "sign-ain",
+      "sign-fa"
+    ]
+  },
+  {
+    "id": "sign-fa",
+    "word": "فاء",
+    "category": "alphabet",
+    "meaning": "الحرف العشرين في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «فاطمة»، أول حرف فاء.",
+    "aliases": [
+      "ف",
+      "الفاء"
+    ],
+    "related": [
+      "sign-ghain",
+      "sign-qaf"
+    ]
+  },
+  {
+    "id": "sign-qaf",
+    "word": "قاف",
+    "category": "alphabet",
+    "meaning": "الحرف الحادي والعشرين في الأبجدية العربية.",
+    "usage": "في تهجئة كلمة «قمر»، أول حرف قاف.",
+    "aliases": [
+      "ق",
+      "القاف"
+    ],
+    "related": [
+      "sign-fa",
+      "sign-kaf"
+    ]
+  },
+  {
+    "id": "sign-kaf",
+    "word": "كاف",
+    "category": "alphabet",
+    "meaning": "الحرف التاني والعشرين في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «كريم»، أول حرف كاف.",
+    "aliases": [
+      "ك",
+      "الكاف"
+    ],
+    "related": [
+      "sign-qaf",
+      "sign-lam"
+    ]
+  },
+  {
+    "id": "sign-lam",
+    "word": "لام",
+    "category": "alphabet",
+    "meaning": "الحرف التالت والعشرين في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «ليلى»، أول حرف لام.",
+    "aliases": [
+      "ل",
+      "اللام"
+    ],
+    "related": [
+      "sign-kaf",
+      "sign-meem"
+    ]
+  },
+  {
+    "id": "sign-meem",
+    "word": "ميم",
+    "category": "alphabet",
+    "meaning": "حرف الميم. من أكتر الحروف استخدامًا في الأسماء.",
+    "usage": "تهجئة «محمد» بتبدأ بالميم.",
+    "aliases": [
+      "م"
+    ],
+    "related": [
+      "sign-noon"
+    ]
+  },
+  {
+    "id": "sign-noon",
+    "word": "نون",
+    "category": "alphabet",
+    "meaning": "حرف النون. بيتكرر في الأسماء وفي نهاية الكلمات.",
+    "usage": "تهجئة «نور» بتبدأ بالنون.",
+    "aliases": [
+      "ن"
+    ],
+    "related": [
+      "sign-meem"
+    ]
+  },
+  {
+    "id": "sign-ha",
+    "word": "هاء",
+    "category": "alphabet",
+    "meaning": "الحرف السادس والعشرين في الأبجدية العربية، وبييجي كتير في آخر الكلمات.",
+    "usage": "في تهجئة اسم «هدى»، أول حرف هاء.",
+    "aliases": [
+      "ه",
+      "الهاء"
+    ],
+    "related": [
+      "sign-haa",
+      "sign-waw"
+    ]
+  },
+  {
+    "id": "sign-waw",
+    "word": "واو",
+    "category": "alphabet",
+    "meaning": "الحرف السابع والعشرين في الأبجدية العربية، وبيستخدم كحرف عطف كمان.",
+    "usage": "في تهجئة اسم «وليد»، أول حرف واو.",
+    "aliases": [
+      "و",
+      "الواو"
+    ],
+    "related": [
+      "sign-ha",
+      "sign-ya"
+    ]
+  },
+  {
+    "id": "sign-grandpa",
+    "word": "جد",
+    "category": "family",
+    "meaning": "أبو الأب أو أبو الأم.",
+    "usage": "«جدي بيحكي حكايات زمان».",
+    "aliases": [
+      "جدي",
+      "الجد"
+    ],
+    "related": [
+      "sign-grandma",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-husband",
+    "word": "جوز",
+    "category": "family",
+    "meaning": "الراجل المتجوز.",
+    "usage": "«جوزها دكتور».",
+    "aliases": [
+      "زوج",
+      "جوزي"
+    ],
+    "related": [
+      "sign-wife",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-wife",
+    "word": "مرات",
+    "category": "family",
+    "meaning": "الست المتجوزة.",
+    "usage": "«مراته بتشتغل مدرّسة».",
+    "aliases": [
+      "زوجة",
+      "مراتي"
+    ],
+    "related": [
+      "sign-husband",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-parents",
+    "word": "والدين",
+    "category": "family",
+    "meaning": "الأب والأم مع بعض.",
+    "usage": "«والدينه ساكنين في الزقازيق».",
+    "aliases": [
+      "الأب والأم",
+      "أهله"
+    ],
+    "related": [
+      "sign-father",
+      "sign-mother"
+    ]
+  },
+  {
+    "id": "sign-relatives",
+    "word": "قرايب",
+    "category": "family",
+    "meaning": "الناس اللي بينك وبينهم نسب من العيلة الكبيرة.",
+    "usage": "«قرايبه جم يسلّموا عليه».",
+    "aliases": [
+      "أقارب",
+      "قرابة"
+    ],
+    "related": [
+      "sign-family",
+      "sign-neighbors"
+    ]
+  },
+  {
+    "id": "sign-neighbors",
+    "word": "جيران",
+    "category": "family",
+    "meaning": "الناس اللي ساكنين جنبك.",
+    "usage": "«جيرانه بيساعدوه في الشغل».",
+    "aliases": [
+      "جار",
+      "الجيران"
+    ],
+    "related": [
+      "sign-home",
+      "sign-relatives"
+    ]
+  },
+  {
+    "id": "sign-twins",
+    "word": "توأم",
+    "category": "family",
+    "meaning": "اتنين اتولدوا في نفس الولادة.",
+    "usage": "«عندها توأم ولد وبنت».",
+    "aliases": [
+      "التوأم"
+    ],
+    "related": [
+      "sign-children",
+      "sign-baby"
+    ]
+  },
+  {
+    "id": "sign-boy",
+    "word": "ولد",
+    "category": "family",
+    "meaning": "الطفل الذكر.",
+    "usage": "«الولد بيروح المدرسة كل يوم».",
+    "aliases": [
+      "طفل",
+      "الولد"
+    ],
+    "related": [
+      "sign-daughter",
+      "sign-children"
+    ]
+  },
+  {
+    "id": "sign-baby",
+    "word": "بيبي",
+    "category": "family",
+    "meaning": "الطفل اللي لسه مولود.",
+    "usage": "«البيبي بينام كتير في الأول».",
+    "aliases": [
+      "رضيع",
+      "طفل صغير"
+    ],
+    "related": [
+      "sign-children",
+      "sign-boy"
+    ]
+  },
+  {
+    "id": "sign-groom",
+    "word": "عريس",
+    "category": "family",
+    "meaning": "الراجل في يوم فرحه.",
+    "usage": "«العريس لابس بدلة».",
+    "aliases": [
+      "العريس"
+    ],
+    "related": [
+      "sign-bride",
+      "sign-suit"
+    ]
+  },
+  {
+    "id": "sign-bride",
+    "word": "عروسة",
+    "category": "family",
+    "meaning": "الست في يوم فرحها.",
+    "usage": "«العروسة لابسة فستان أبيض».",
+    "aliases": [
+      "العروسة"
+    ],
+    "related": [
+      "sign-groom",
+      "sign-dress"
+    ]
+  },
+  {
+    "id": "sign-children",
+    "word": "أطفال",
+    "category": "family",
+    "meaning": "الولاد الصغيرين.",
+    "usage": "«الأطفال بيلعبوا في الشارع».",
+    "aliases": [
+      "عيال",
+      "ولاد"
+    ],
+    "related": [
+      "sign-boy",
+      "sign-baby"
+    ]
+  },
+  {
+    "id": "sign-clothes",
+    "word": "هدوم",
+    "category": "clothing",
+    "meaning": "أي حاجة بتتلبس على الجسم.",
+    "usage": "«لازم أشتري هدوم للشتا».",
+    "aliases": [
+      "ملابس",
+      "لبس"
+    ],
+    "related": [
+      "sign-shirt",
+      "sign-pants"
+    ]
+  },
+  {
+    "id": "sign-shirt",
+    "word": "قميص",
+    "category": "clothing",
+    "meaning": "لبس بأكمام بيتلبس على النص العلوي، وبيبقى بقبة وأزرار.",
+    "usage": "«لبست قميص أبيض في الشغل».",
+    "aliases": [
+      "القميص"
+    ],
+    "related": [
+      "sign-tshirt",
+      "sign-blouse"
+    ]
+  },
+  {
+    "id": "sign-tshirt",
+    "word": "تي شيرت",
+    "category": "clothing",
+    "meaning": "قميص قطني بأكمام قصيرة ومن غير قبة.",
+    "usage": "«التي شيرت ده مريح في الصيف».",
+    "aliases": [
+      "تيشرت"
+    ],
+    "related": [
+      "sign-shirt"
+    ]
+  },
+  {
+    "id": "sign-pants",
+    "word": "بنطلون",
+    "category": "clothing",
+    "meaning": "لبس بيغطي الرجلين كل واحدة لوحدها.",
+    "usage": "«البنطلون ده طويل عليّ».",
+    "aliases": [
+      "سروال"
+    ],
+    "related": [
+      "sign-skirt",
+      "sign-shorts"
+    ]
+  },
+  {
+    "id": "sign-dress",
+    "word": "فستان",
+    "category": "clothing",
+    "meaning": "لبس واحد بيغطي الجسم كله لحد الرجلين.",
+    "usage": "«فستانها لونه أحمر».",
+    "aliases": [
+      "الفستان"
+    ],
+    "related": [
+      "sign-bride",
+      "sign-skirt"
+    ]
+  },
+  {
+    "id": "sign-skirt",
+    "word": "جيبة",
+    "category": "clothing",
+    "meaning": "لبس بيغطي الجزء السفلي من الجسم بس.",
+    "usage": "«الجيبة دي قصيرة شوية».",
+    "aliases": [
+      "جيبه",
+      "الجيبة"
+    ],
+    "related": [
+      "sign-pants",
+      "sign-dress"
+    ]
+  },
+  {
+    "id": "sign-galabiyya",
+    "word": "جلابية",
+    "category": "clothing",
+    "meaning": "لبس مصري واسع بطول الجسم، بيتلبس في البيت أو في الريف.",
+    "usage": "«جدي بيلبس جلابية في البيت».",
+    "aliases": [
+      "الجلابية"
+    ],
+    "related": [
+      "sign-clothes",
+      "sign-dress"
+    ]
+  },
+  {
+    "id": "sign-coat",
+    "word": "بالطو",
+    "category": "clothing",
+    "meaning": "لبس تقيل بيتلبس برّه في الشتا.",
+    "usage": "«الشتا برّه، خد البالطو معاك».",
+    "aliases": [
+      "معطف"
+    ],
+    "related": [
+      "sign-jacket"
+    ]
+  },
+  {
+    "id": "sign-jacket",
+    "word": "جاكيت",
+    "category": "clothing",
+    "meaning": "لبس خفيف بأكمام وسحاب، بيتلبس فوق الهدوم.",
+    "usage": "«الجاكيت ده دفا».",
+    "aliases": [
+      "جاكت"
+    ],
+    "related": [
+      "sign-coat",
+      "sign-pullover"
+    ]
+  },
+  {
+    "id": "sign-pullover",
+    "word": "بلوفر",
+    "category": "clothing",
+    "meaning": "لبس صوف بيتلبس من فوق الراس.",
+    "usage": "«البلوفر ده صوف تقيل».",
+    "aliases": [
+      "سويتر",
+      "بلوفر صوف"
+    ],
+    "related": [
+      "sign-jacket",
+      "sign-coat"
+    ]
+  },
+  {
+    "id": "sign-suit",
+    "word": "بدلة",
+    "category": "clothing",
+    "meaning": "جاكيت وبنطلون من نفس القماش، للشغل والمناسبات.",
+    "usage": "«لبس بدلة في الفرح».",
+    "aliases": [
+      "البدلة"
+    ],
+    "related": [
+      "sign-tie",
+      "sign-groom"
+    ]
+  },
+  {
+    "id": "sign-tie",
+    "word": "كرافتة",
+    "category": "clothing",
+    "meaning": "شريط بيتلف حوالين الرقبة مع القميص.",
+    "usage": "«الكرافتة دي حرير».",
+    "aliases": [
+      "ربطة عنق"
+    ],
+    "related": [
+      "sign-suit",
+      "sign-shirt"
+    ]
+  },
+  {
+    "id": "sign-belt",
+    "word": "حزام",
+    "category": "clothing",
+    "meaning": "شريط بيتلف على الوسط بيمسك البنطلون.",
+    "usage": "«الحزام ده جلد».",
+    "aliases": [
+      "زمام"
+    ],
+    "related": [
+      "sign-pants"
+    ]
+  },
+  {
+    "id": "sign-hat",
+    "word": "طاقية",
+    "category": "clothing",
+    "meaning": "حاجة بتتلبس على الدماغ.",
+    "usage": "«لبس طاقية في الشمس».",
+    "aliases": [
+      "كاب",
+      "قبعة"
+    ],
+    "related": [
+      "sign-headscarf"
+    ]
+  },
+  {
+    "id": "sign-headscarf",
+    "word": "طرحة",
+    "category": "clothing",
+    "meaning": "قماش بيتلف على الراس والشعر.",
+    "usage": "«الطرحة دي قطن».",
+    "aliases": [
+      "حجاب",
+      "ايشارب"
+    ],
+    "related": [
+      "sign-hat",
+      "sign-scarf"
+    ]
+  },
+  {
+    "id": "sign-scarf",
+    "word": "سكارف",
+    "category": "clothing",
+    "meaning": "قماش طويل بيتلف على الرقبة.",
+    "usage": "«السكارف ده بيدفّي الرقبة».",
+    "aliases": [
+      "ايشارب"
+    ],
+    "related": [
+      "sign-headscarf",
+      "sign-shawl"
+    ]
+  },
+  {
+    "id": "sign-shawl",
+    "word": "شال",
+    "category": "clothing",
+    "meaning": "قماش واسع بيتغطى بيه الكتاف.",
+    "usage": "«شال صوف على الكتاف».",
+    "aliases": [
+      "الشال"
+    ],
+    "related": [
+      "sign-scarf"
+    ]
+  },
+  {
+    "id": "sign-gloves",
+    "word": "جوانتي",
+    "category": "clothing",
+    "meaning": "لبس للإيدين.",
+    "usage": "«جوانتي صوف في الشتا».",
+    "aliases": [
+      "قفاز",
+      "جوانتيات"
+    ],
+    "related": [
+      "sign-socks",
+      "sign-coat"
+    ]
+  },
+  {
+    "id": "sign-socks",
+    "word": "شراب",
+    "category": "clothing",
+    "meaning": "لبس للرجلين بيتلبس جوه الجزمة.",
+    "usage": "«شراب قطن أبيض».",
+    "aliases": [
+      "جوارب",
+      "شرابات"
+    ],
+    "related": [
+      "sign-shoes"
+    ]
+  },
+  {
+    "id": "sign-shoes",
+    "word": "جزمة",
+    "category": "clothing",
+    "meaning": "لبس للرجلين بيتلبس برّه البيت.",
+    "usage": "«الجزمة دي جديدة».",
+    "aliases": [
+      "حذاء",
+      "جزم"
+    ],
+    "related": [
+      "sign-sandals",
+      "sign-socks"
+    ]
+  },
+  {
+    "id": "sign-sandals",
+    "word": "صندل",
+    "category": "clothing",
+    "meaning": "جزمة مفتوحة بسيور، للصيف.",
+    "usage": "«الصندل ده للصيف».",
+    "aliases": [
+      "صندل مفتوح"
+    ],
+    "related": [
+      "sign-shoes",
+      "sign-flipflops"
+    ]
+  },
+  {
+    "id": "sign-flipflops",
+    "word": "شبشب",
+    "category": "clothing",
+    "meaning": "صندل بسيور بين الأصابع، للبيت أو البحر.",
+    "usage": "«الشبشب ده مريح».",
+    "aliases": [
+      "شبشب أصبع"
+    ],
+    "related": [
+      "sign-sandals"
+    ]
+  },
+  {
+    "id": "sign-shorts",
+    "word": "شورت",
+    "category": "clothing",
+    "meaning": "بنطلون قصير لحد الركبة.",
+    "usage": "«لبس شورت في البحر».",
+    "aliases": [
+      "بنطلون قصير"
+    ],
+    "related": [
+      "sign-pants",
+      "sign-swimsuit"
+    ]
+  },
+  {
+    "id": "sign-swimsuit",
+    "word": "مايوه",
+    "category": "clothing",
+    "meaning": "لبس مخصوص للسباحة.",
+    "usage": "«المايوه ده جديد».",
+    "aliases": [
+      "لبس بحر"
+    ],
+    "related": [
+      "sign-shorts"
+    ]
+  },
+  {
+    "id": "sign-underwear",
+    "word": "لبس داخلي",
+    "category": "clothing",
+    "meaning": "اللبس اللي بيتلبس تحت الهدوم.",
+    "usage": "«غيّر اللبس الداخلي».",
+    "aliases": [
+      "ملابس داخلية"
+    ],
+    "related": [
+      "sign-clothes"
+    ]
+  },
+  {
+    "id": "sign-blouse",
+    "word": "بلوزة",
+    "category": "clothing",
+    "meaning": "قميص نسائي خفيف.",
+    "usage": "«البلوزة دي حرير».",
+    "aliases": [
+      "بلوزه"
+    ],
+    "related": [
+      "sign-shirt"
+    ]
+  },
+  {
+    "id": "sign-apron",
+    "word": "مريلة",
+    "category": "clothing",
+    "meaning": "لبس بيتلف على الجسم بيحمي الهدوم وقت الشغل.",
+    "usage": "«لبس مريلة قبل ما يطبخ».",
+    "aliases": [
+      "مريلة المطبخ",
+      "أبرون"
+    ],
+    "related": [
+      "sign-clothes",
+      "sign-kitchen"
+    ]
+  },
+  {
+    "id": "sign-ya",
+    "word": "ياء",
+    "category": "alphabet",
+    "meaning": "آخر حرف في الأبجدية العربية.",
+    "usage": "في تهجئة اسم «ياسمين»، أول حرف ياء.",
+    "aliases": [
+      "ي",
+      "الياء"
+    ],
+    "related": [
+      "sign-waw",
+      "sign-alif"
     ]
   }
 ]

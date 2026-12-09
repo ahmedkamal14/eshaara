@@ -7,6 +7,7 @@ import {
   Repeat, RotateCcw, Search, Settings, Shapes, Siren, Sprout, Star, Sun, Target, Trash2, Trophy,
   Type, User, Users, Utensils, Video, X, Zap, ArrowLeft, ArrowRight, Sparkles, CircleCheck,
   CircleX, Volume2, Eye, EyeOff, Camera, ShieldCheck, Download, Upload, Bookmark, Pencil,
+  Smartphone, SquarePlus, Shirt,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -23,6 +24,7 @@ const MAP: Record<string, LucideIcon> = {
   "arrow-left": ArrowLeft, "arrow-right": ArrowRight, sparkles: Sparkles, "check-circle": CircleCheck,
   "x-circle": CircleX, sound: Volume2, eye: Eye, "eye-off": EyeOff, camera: Camera, shield: ShieldCheck,
   download: Download, upload: Upload, bookmark: Bookmark, pencil: Pencil,
+  smartphone: Smartphone, install: SquarePlus, shirt: Shirt,
 };
 
 export function DynamicIcon({ name, className }: { name: string; className?: string }) {

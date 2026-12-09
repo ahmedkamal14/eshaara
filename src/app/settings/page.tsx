@@ -5,6 +5,7 @@ import { useStore } from "@/lib/store";
 import { Badge, Button, Card, Modal, SectionTitle, Segmented, SkeletonPage, Toggle } from "@/components/ui";
 import { PageHeader } from "@/components/PageHeader";
 import { DynamicIcon } from "@/components/icons";
+import { InstallCard } from "@/components/InstallApp";
 import { mediaConfig } from "@/lib/data";
 import { verifiedCount } from "@/lib/media";
 import { formatMinutes } from "@/lib/utils";
@@ -79,6 +80,8 @@ export default function SettingsPage() {
           </div>
         </div>
       </Card>
+
+      <InstallCard />
 
       <Card>
         <SectionTitle title="سهولة الوصول" subtitle="التطبيق بيتكيف مع احتياجك" />
@@ -196,6 +199,29 @@ export default function SettingsPage() {
               صور موثّقة: {verifiedCount()}
             </Badge>
             <Badge tone="neutral">لغة الإشارة: {mediaConfig.signLanguage}</Badge>
+          </div>
+          <div className="rounded-2xl bg-surface p-3">
+            <p className="text-xs font-bold">مصادر الصور</p>
+            <ul className="mt-2 space-y-2">
+              {(mediaConfig.sources || []).map((source) => {
+                const count = Object.values(mediaConfig.verified).filter((v) => v.source === source.key).length;
+                return (
+                  <li key={source.key} className="text-xs leading-6 text-muted">
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="font-bold text-brand-700 underline underline-offset-4"
+                    >
+                      {source.name}
+                    </a>
+                    <span className="mr-1 text-ink/70"> — {count} صورة</span>
+                    <span className="block">{source.note}</span>
+                    <span className="block text-[11px]">الترخيص: {source.license}</span>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
           <div className="rounded-2xl bg-surface p-3">
             <p className="text-xs font-bold">خطوات إضافة صورة موثّقة (بدون تعديل كود)</p>

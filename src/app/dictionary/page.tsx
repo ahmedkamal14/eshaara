@@ -74,7 +74,7 @@ export default function DictionaryPage() {
       <PageHeader
         eyebrow="القاموس"
         title="قاموس الإشارات"
-        description={`${dictionary.length} كلمة في ١٠ أقسام، بمعنى كل كلمة وطريقة استخدامها. الصور الموثّقة بتتضاف من ملف إعدادات واحد لما تتأكد من مختص.`}
+        description={`${dictionary.length} كلمة في ${categories.length} أقسام، بمعنى كل كلمة وطريقة استخدامها. الصور الموثّقة بتتضاف من ملف إعدادات واحد لما تتأكد من مختص.`}
         action={
           <Button
             variant="secondary"

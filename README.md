@@ -98,9 +98,9 @@ npx gh-pages -d out      # أو ارفع محتوى out يدويًا
 | --- | --- |
 | `data/levels.json` | ٦ مستويات |
 | `data/modules.json` | ١٩ وحدة |
-| `data/categories.json` | ١٠ أقسام للقاموس |
+| `data/categories.json` | ١١ قسم للقاموس |
 | `data/lessons/level-1..6.json` | ٥٧ درس (أهداف، خطوات، كلمات، ملاحظات وش، أخطاء شائعة، أمثلة، تدريب، مراجعة، اختبار) |
-| `data/dictionary.json` | ١١٦ كلمة مع المعنى والاستخدام والأسماء البديلة |
+| `data/dictionary.json` | ١٧٤ كلمة مع المعنى والاستخدام والأسماء البديلة |
 | `data/achievements.json` | ١٤ إنجاز بشروط حقيقية |
 | `data/challenges.json` | ٨ تحديات يومية |
 | `data/media-config.json` | إعدادات الصور والتوثيق |
@@ -163,7 +163,25 @@ node --env-file=.env.local scripts/seed-supabase.mjs # بذر مباشر
 
 - **فيديو**: مؤجّل (شوف فوق).
 - **حسابات/مزامنة**: التخزين محلي بالكامل.
-- **صور إشارات موثّقة**: صفر صور لحد الآن. كل الإشارات بتظهر بـ placeholder واضح وموسوم، والقاموس بيشرح المعنى والاستخدام من غير ما يدّعي حركة.
+- **صور إشارات موثّقة**: ٩٥ صورة من ١٧٤ كلمة في القاموس (٥٥٪). الباقي بيظهر بـ placeholder واضح وموسوم، والقاموس بيشرح المعنى والاستخدام من غير ما يدّعي حركة.
+
+### مصادر الصور المستخدمة
+
+| المصدر | عدد الصور | الترخيص |
+| --- | --- | --- |
+| [وحدة الصم في مصر القديمة (Old Cairo Deaf Unit)](https://oldcairodeafunit.github.io/) — حروف الأبجدية وكلمات العيلة والملابس | ٧٧ | مفيش ترخيص مكتوب منشور على الموقع؛ الاستخدام هنا في تطبيق شخصي بقرار صاحب التطبيق |
+| [Arabic Sign Language (ArSL) for numbers — Eslam Ezzat](https://www.kaggle.com/datasets/eslamezzat/arabic-sign-language-arsl-for-numbers) | ١٠ | CC0 1.0 (Public Domain) |
+| [Arabic Sign Language (ArSL) for Words — Eslam Ezzat](https://www.kaggle.com/datasets/eslamezzat/arabic-sign-language-arsl-for-words) | ٨ | CC0 1.0 (Public Domain) |
+
+كل صورة في التطبيق بيظهر معاها المصدر على نفس الكارت، والمصادر كلها مذكورة كمان في شاشة الإعدادات تحت «المحتوى المرئي والتوثيق».
+
+مجلد وحدة الصم في القاهرة القديمة فيه ١٢٥ GIF (حروف ٣٩، عيلة ٤٤، ملابس ٤٢)؛ استخدمنا منها ٧٧ إشارة، والباقي نسخ بديلة لنفس الإشارة (ا2، ب2، ر2…) أو كلمات مالهاش مدخل في المنهج (شحات، أرملة، بيجامة داخلية، إلخ).
+
+### سكربتات الصور
+
+- `scripts/fetch-ocu-media.py` — بينزّل الـ GIF من موقع وحدة الصم ويستخرج فريم واحد لكل إشارة (Pillow: `pip install pillow`).
+- `scripts/apply-ocu-import.mjs` — بينقل الفريمات لمكانها في `public/media/signs/` ويكتب التوثيق في `data/media-config.json` (بيانات المصدر والنسب لكل صورة).
+- `scripts/import-sign-media.mjs` — نفس الفكرة لمجموعات كاجل (أرقام وكلمات).
 - **الكاميرا**: تمرين ذاتي للتصوير أمام الكاميرا، والتطبيق بيقول صريح إنه مش بيتعرف على الإشارة ومش بيقيّمها.
 
 ## هيكل المشروع

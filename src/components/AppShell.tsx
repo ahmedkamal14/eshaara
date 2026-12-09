@@ -7,6 +7,7 @@ import { NAV } from "@/lib/nav";
 import { useStore } from "@/lib/store";
 import { cn, timeAgoAr } from "@/lib/utils";
 import { DynamicIcon } from "@/components/icons";
+import { InstallButton } from "@/components/InstallApp";
 import { Badge, Button } from "@/components/ui";
 import { xpLevel } from "@/lib/selectors";
 
@@ -98,6 +99,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             </div>
 
             <div className="flex items-center gap-1.5">
+              <InstallButton />
               <Link
                 href="/achievements"
                 aria-label="الإنجازات"

@@ -1,12 +1,68 @@
 [
-  { "id": "alphabet", "title": "الحروف", "icon": "type", "color": "violet" },
-  { "id": "numbers", "title": "الأرقام", "icon": "hash", "color": "indigo" },
-  { "id": "greetings", "title": "التحيات", "icon": "hand", "color": "teal" },
-  { "id": "family", "title": "العيلة", "icon": "users", "color": "rose" },
-  { "id": "food", "title": "الأكل والشرب", "icon": "utensils", "color": "amber" },
-  { "id": "feelings", "title": "المشاعر", "icon": "heart", "color": "pink" },
-  { "id": "places", "title": "الأماكن", "icon": "map-pin", "color": "emerald" },
-  { "id": "verbs", "title": "الأفعال", "icon": "activity", "color": "sky" },
-  { "id": "daily", "title": "الحياة اليومية", "icon": "sun", "color": "orange" },
-  { "id": "emergency", "title": "الطوارئ", "icon": "siren", "color": "red" }
+  {
+    "id": "alphabet",
+    "title": "الحروف",
+    "icon": "type",
+    "color": "violet"
+  },
+  {
+    "id": "numbers",
+    "title": "الأرقام",
+    "icon": "hash",
+    "color": "indigo"
+  },
+  {
+    "id": "greetings",
+    "title": "التحيات",
+    "icon": "hand",
+    "color": "teal"
+  },
+  {
+    "id": "family",
+    "title": "العيلة",
+    "icon": "users",
+    "color": "rose"
+  },
+  {
+    "id": "food",
+    "title": "الأكل والشرب",
+    "icon": "utensils",
+    "color": "amber"
+  },
+  {
+    "id": "feelings",
+    "title": "المشاعر",
+    "icon": "heart",
+    "color": "pink"
+  },
+  {
+    "id": "places",
+    "title": "الأماكن",
+    "icon": "map-pin",
+    "color": "emerald"
+  },
+  {
+    "id": "verbs",
+    "title": "الأفعال",
+    "icon": "activity",
+    "color": "sky"
+  },
+  {
+    "id": "daily",
+    "title": "الحياة اليومية",
+    "icon": "sun",
+    "color": "orange"
+  },
+  {
+    "id": "clothing",
+    "title": "الملابس",
+    "icon": "shirt",
+    "color": "cyan"
+  },
+  {
+    "id": "emergency",
+    "title": "الطوارئ",
+    "icon": "siren",
+    "color": "red"
+  }
 ]

@@ -89,6 +89,18 @@ export type VerifiedMedia = {
   sourceUrl?: string;
   dialect?: string;
   videoPath?: string | null;
+  dataset?: string;
+  credit?: string;
+  license?: string;
+  source?: string;
+};
+
+export type MediaSource = {
+  key: string;
+  name: string;
+  url: string;
+  note: string;
+  license: string;
 };
 
 export type MediaConfig = {
@@ -110,6 +122,7 @@ export type MediaConfig = {
     playbackSpeeds: number[];
   };
   verified: Record<string, VerifiedMedia>;
+  sources?: MediaSource[];
   placeholderLabel: string;
   placeholderHint: string;
   verificationSteps: string[];

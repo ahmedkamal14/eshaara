@@ -1,21 +1,47 @@
 /* إشارة — service worker
-   Cache-first app shell so a visited page keeps working offline.
-   Storage of learner progress is NOT here: it lives in IndexedDB (see src/lib/storage.ts). */
+   بيخزّن التطبيق وقت التثبيت (كل الصفحات لو ملف precache.json موجود، وإلا
+   الشاشات الأساسية) عشان النسخة المثبّتة تفتح وتشتغل من غير إنترنت.
+   تقدم المتعلم مش هنا: هو في IndexedDB (src/lib/storage.ts). */
 
-const VERSION = "eshaara-v1";
+const VERSION = "eshaara-v2";
 const SHELL = `${VERSION}-shell`;
 const RUNTIME = `${VERSION}-runtime`;
 const SCOPE_PATH = new URL(self.registration.scope).pathname.replace(/\/$/, "");
 const ROOT = `${SCOPE_PATH}/`;
 
+// الشاشات الأساسية — بتتخزن دايمًا، حتى لو ملف القائمة مش موجود
+const CORE = [
+  `${ROOT}`,
+  `${ROOT}learn/`,
+  `${ROOT}dictionary/`,
+  `${ROOT}practice/`,
+  `${ROOT}progress/`,
+  `${ROOT}achievements/`,
+  `${ROOT}settings/`,
+  `${ROOT}manifest.webmanifest`,
+  `${ROOT}icon.svg`,
+  `${ROOT}icons/icon-192.png`,
+  `${ROOT}icons/icon-512.png`,
+  `${ROOT}icons/maskable-512.png`,
+];
+
+async function precache() {
+  const cache = await caches.open(SHELL);
+
+  // قائمة كل الصفحات بتتولد وقت البناء الستاتيك (scripts/precache-manifest.mjs)
+  let list = [];
+  try {
+    const res = await fetch(`${ROOT}precache.json`, { cache: "no-store" });
+    if (res.ok) list = await res.json();
+  } catch {
+    /* مفيش قائمة: بنكمل بالأساسيات */
+  }
+  const urls = Array.from(new Set([...CORE, ...(Array.isArray(list) ? list : [])]));
+  await Promise.all(urls.map((url) => cache.add(url).catch(() => undefined)));
+}
+
 self.addEventListener("install", (event) => {
-  event.waitUntil(
-    caches
-      .open(SHELL)
-      .then((cache) => cache.addAll([ROOT, `${ROOT}manifest.webmanifest`, `${ROOT}icon.svg`]))
-      .catch(() => undefined)
-      .then(() => self.skipWaiting()),
-  );
+  event.waitUntil(precache().then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
@@ -33,7 +59,6 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Page navigations: network first, cached page as fallback, then the app root.
   if (request.mode === "navigate") {
     event.respondWith(
       fetch(request)
@@ -42,16 +67,18 @@ self.addEventListener("fetch", (event) => {
           caches.open(RUNTIME).then((cache) => cache.put(request, copy)).catch(() => undefined);
           return response;
         })
-        .catch(() =>
-          caches.match(request).then((cached) => cached || caches.match(ROOT).then((root) => root || Response.error())),
-        ),
+        .catch(async () => {
+          const cached = await caches.match(request, { ignoreSearch: true });
+          if (cached) return cached;
+          const shell = await caches.match(ROOT);
+          return shell || Response.error();
+        }),
     );
     return;
   }
 
-  // Build assets, fonts, icons: cache first, refresh in the background.
   event.respondWith(
-    caches.match(request).then((cached) => {
+    caches.match(request, { ignoreSearch: true }).then((cached) => {
       const network = fetch(request)
         .then((response) => {
           if (response && response.ok) {

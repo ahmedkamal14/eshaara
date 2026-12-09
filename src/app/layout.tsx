@@ -20,7 +20,12 @@ export const metadata: Metadata = {
   applicationName: "إشارة",
   appleWebApp: { capable: true, title: "إشارة", statusBarStyle: "default" },
   icons: {
-    icon: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icon.svg`, type: "image/svg+xml" }],
+    icon: [
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icon.svg`, type: "image/svg+xml" },
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/icon-192.png`, sizes: "192x192", type: "image/png" },
+      { url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/icon-512.png`, sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/icons/apple-touch-icon.png`, sizes: "180x180" }],
   },
 };
 

@@ -11,7 +11,9 @@
     "lint": "next lint",
     "seed:sql": "node scripts/generate-seed.mjs",
     "seed:supabase": "node scripts/seed-supabase.mjs",
-    "verify": "node scripts/verify.mjs"
+    "verify": "node scripts/verify.mjs",
+    "build:site": "NEXT_PUBLIC_STATIC_EXPORT=true next build",
+    "postbuild": "node scripts/precache-manifest.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.47.10",
