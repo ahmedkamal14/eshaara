@@ -1,0 +1,16 @@
+[
+  { "id": "first-step", "title": "أول خطوة", "description": "خلصت أول درس ليك في إشارة.", "icon": "footprints", "tier": "bronze", "xp": 30, "condition": { "type": "lessons_completed", "count": 1 } },
+  { "id": "five-lessons", "title": "ماشي بثبات", "description": "خلصت ٥ دروس.", "icon": "flame", "tier": "bronze", "xp": 50, "condition": { "type": "lessons_completed", "count": 5 } },
+  { "id": "twenty-lessons", "title": "نص الطريق", "description": "خلصت ٢٠ درس.", "icon": "milestone", "tier": "silver", "xp": 120, "condition": { "type": "lessons_completed", "count": 20 } },
+  { "id": "sign-explorer", "title": "مستكشف الإشارات", "description": "اتعلمت ٢٠ كلمة من القاموس.", "icon": "compass", "tier": "silver", "xp": 100, "condition": { "type": "words_learned", "count": 20 } },
+  { "id": "word-collector", "title": "جامع الكلمات", "description": "اتعلمت ٥٠ كلمة.", "icon": "library", "tier": "gold", "xp": 200, "condition": { "type": "words_learned", "count": 50 } },
+  { "id": "streak-3", "title": "تلاتة على التوالي", "description": "اتعلمت ٣ أيام ورا بعض.", "icon": "flame", "tier": "bronze", "xp": 40, "condition": { "type": "streak", "count": 3 } },
+  { "id": "streak-7", "title": "بطل الاستمرارية", "description": "٧ أيام متواصلة من غير ما تقطع.", "icon": "trophy", "tier": "gold", "xp": 150, "condition": { "type": "streak", "count": 7 } },
+  { "id": "streak-30", "title": "شهر كامل", "description": "٣٠ يوم متواصلين. ده إنجاز كبير.", "icon": "crown", "tier": "platinum", "xp": 400, "condition": { "type": "streak", "count": 30 } },
+  { "id": "quiz-master", "title": "ملك المراجعة", "description": "خلصت ١٠ اختبارات.", "icon": "brain", "tier": "silver", "xp": 120, "condition": { "type": "quizzes_completed", "count": 10 } },
+  { "id": "sharp-shooter", "title": "دقة عالية", "description": "جبت ٩٠٪ أو أكتر في اختبار.", "icon": "target", "tier": "silver", "xp": 80, "condition": { "type": "quiz_score", "count": 90 } },
+  { "id": "level-one-expert", "title": "خبير الأساسيات", "description": "خلصت مستوى البداية والأساسيات كله.", "icon": "award", "tier": "gold", "xp": 250, "condition": { "type": "level_completed", "count": 1 } },
+  { "id": "dictionary-visitor", "title": "اللي بيدوّر بيلاقي", "description": "استخدمت البحث في القاموس ٣ مرات.", "icon": "search", "tier": "bronze", "xp": 20, "condition": { "type": "dictionary_searches", "count": 3 } },
+  { "id": "reviewer", "title": "مذاكر شاطر", "description": "خلّصت أول مراجعة ذكية.", "icon": "repeat", "tier": "bronze", "xp": 40, "condition": { "type": "reviews_completed", "count": 1 } },
+  { "id": "night-owl", "title": "بومة الليل", "description": "ذاكرت بعد ١٢ بالليل ٣ مرات.", "icon": "moon", "tier": "bronze", "xp": 30, "condition": { "type": "night_sessions", "count": 3 } }
+]

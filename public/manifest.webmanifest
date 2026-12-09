@@ -1,0 +1,16 @@
+{
+  "name": "إشارة — اتعلم لغة الإشارة المصرية",
+  "short_name": "إشارة",
+  "description": "منهج كامل لتعلم لغة الإشارة المصرية: دروس، قاموس، تدريب، واختبارات. تقدمك محفوظ على جهازك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF8F2",
+  "theme_color": "#4C2DA6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

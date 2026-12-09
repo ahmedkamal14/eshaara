@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ch-1",
+    "title": "إشارة النهارده",
+    "description": "اتعلم إشارة «صباح الخير» واستخدمها في أول محادثة ليك النهارده.",
+    "reward": 20,
+    "type": "learn_word",
+    "target": "صباح الخير"
+  },
+  {
+    "id": "ch-2",
+    "title": "٣ كلمات في ٥ دقايق",
+    "description": "افتح القاموس واتعلم ٣ كلمات جديدة من قسم التحيات.",
+    "reward": 25,
+    "type": "learn_words",
+    "target": 3
+  },
+  {
+    "id": "ch-3",
+    "title": "اختبار سريع",
+    "description": "خد اختبار قصير وجيب ٧٠٪ على الأقل.",
+    "reward": 30,
+    "type": "quiz",
+    "target": 70
+  },
+  {
+    "id": "ch-4",
+    "title": "راجع اللي فات",
+    "description": "اعمل مراجعة ذكية للإشارات اللي محتاجة مراجعة النهارده.",
+    "reward": 25,
+    "type": "review",
+    "target": 5
+  },
+  {
+    "id": "ch-5",
+    "title": "راجع المفضلة",
+    "description": "افتح ٣ كلمات من المفضلة وراجعها.",
+    "reward": 15,
+    "type": "favorites",
+    "target": 3
+  },
+  {
+    "id": "ch-6",
+    "title": "جرّب قدام المراية",
+    "description": "افتح درس وكرر الحركة ٥ مرات قدام المراية.",
+    "reward": 15,
+    "type": "practice",
+    "target": 5
+  },
+  {
+    "id": "ch-7",
+    "title": "كمّل درس",
+    "description": "خلّص درس كامل من المستوى اللي انت فيه.",
+    "reward": 30,
+    "type": "lesson",
+    "target": 1
+  },
+  {
+    "id": "ch-8",
+    "title": "اتعلم من الأخطاء",
+    "description": "افتح مراجعة الأخطاء وصلّح ٣ غلطات.",
+    "reward": 20,
+    "type": "mistakes",
+    "target": 3
+  }
+]

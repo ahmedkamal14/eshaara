@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "sign-alif",
+    "word": "ألف",
+    "category": "alphabet",
+    "meaning": "أول حرف في الأبجدية العربية. بيستخدم في تهجئة الأسماء اللي بتبدأ بألف.",
+    "usage": "في تهجئة اسم «أحمد»، أول حرف هو الألف.",
+    "aliases": [
+      "ا",
+      "الألف"
+    ],
+    "related": [
+      "sign-ba",
+      "sign-ta"
+    ]
+  },
+  {
+    "id": "sign-ba",
+    "word": "باء",
+    "category": "alphabet",
+    "meaning": "حرف الباء. من الحروف اللي بتتكرر كتير في الأسماء المصرية.",
+    "usage": "تهجئة اسم «بسنت» بتبدأ بالباء.",
+    "aliases": [
+      "ب"
+    ],
+    "related": [
+      "sign-alif",
+      "sign-ta"
+    ]
+  },
+  {
+    "id": "sign-ta",
+    "word": "تاء",
+    "category": "alphabet",
+    "meaning": "حرف التاء. في الكتابة ممكن يتشابه مع الثاء، وده محتاج دقة في التهجئة.",
+    "usage": "تهجئة اسم «تامر» بتبدأ بالتاء.",
+    "aliases": [
+      "ت"
+    ],
+    "related": [
+      "sign-tha",
+      "sign-ba"
+    ]
+  },
+  {
+    "id": "sign-tha",
+    "word": "ثاء",
+    "category": "alphabet",
+    "meaning": "حرف الثاء. بيتلخبط مع التاء في السمع والكتابة، والتهجئة بتحل اللبس.",
+    "usage": "في تهجئة «ثابت» أول حرف ثاء.",
+    "aliases": [
+      "ث"
+    ],
+    "related": [
+      "sign-ta"
+    ]
+  },
+  {
+    "id": "sign-jeem",
+    "word": "جيم",
+    "category": "alphabet",
+    "meaning": "حرف الجيم المصري. بيتنطق جيم مصرية في الكلام العادي.",
+    "usage": "تهجئة «جميلة» بتبدأ بالجيم.",
+    "aliases": [
+      "ج"
+    ],
+    "related": [
+      "sign-haa",
+      "sign-seen"
+    ]
+  },
+  {
+    "id": "sign-haa",
+    "word": "حاء",
+    "category": "alphabet",
+    "meaning": "حرف الحاء. من الحروف اللي ليها شكل مميز في الكتابة.",
+    "usage": "تهجئة «حسن» بتبدأ بالحاء.",
+    "aliases": [
+      "ح"
+    ],
+    "related": [
+      "sign-jeem",
+      "sign-seen"
+    ]
+  },
+  {
+    "id": "sign-seen",
+    "word": "سين",
+    "category": "alphabet",
+    "meaning": "حرف السين. بيتلخبط مع الشين في السرعة، والوقفة بتحل الفرق.",
+    "usage": "تهجئة «سلمى» بتبدأ بالسين.",
+    "aliases": [
+      "س"
+    ],
+    "related": [
+      "sign-sheen"
+    ]
+  },
+  {
+    "id": "sign-sheen",
+    "word": "شين",
+    "category": "alphabet",
+    "meaning": "حرف الشين. قريب من السين، والتهجئة الواضحة بتفرق بينهم.",
+    "usage": "تهجئة «شريف» بتبدأ بالشين.",
+    "aliases": [
+      "ش"
+    ],
+    "related": [
+      "sign-seen"
+    ]
+  },
+  {
+    "id": "sign-meem",
+    "word": "ميم",
+    "category": "alphabet",
+    "meaning": "حرف الميم. من أكتر الحروف استخدامًا في الأسماء.",
+    "usage": "تهجئة «محمد» بتبدأ بالميم.",
+    "aliases": [
+      "م"
+    ],
+    "related": [
+      "sign-noon"
+    ]
+  },
+  {
+    "id": "sign-noon",
+    "word": "نون",
+    "category": "alphabet",
+    "meaning": "حرف النون. بيتكرر في الأسماء وفي نهاية الكلمات.",
+    "usage": "تهجئة «نور» بتبدأ بالنون.",
+    "aliases": [
+      "ن"
+    ],
+    "related": [
+      "sign-meem"
+    ]
+  },
+  {
+    "id": "sign-one",
+    "word": "واحد",
+    "category": "numbers",
+    "meaning": "الرقم ١. أول رقم في العد.",
+    "usage": "«عندي واحد أخ» — الرقم هنا بيحدد العدد.",
+    "aliases": [
+      "١"
+    ],
+    "related": [
+      "sign-two",
+      "sign-three"
+    ]
+  },
+  {
+    "id": "sign-two",
+    "word": "اتنين",
+    "category": "numbers",
+    "meaning": "الرقم ٢. بيستخدم في العدد والوقت والأسعار.",
+    "usage": "«تذكرة لاتنين» — العدد بييجي بعد الاسم.",
+    "aliases": [
+      "٢",
+      "اثنين"
+    ],
+    "related": [
+      "sign-one",
+      "sign-three"
+    ]
+  },
+  {
+    "id": "sign-three",
+    "word": "تلاتة",
+    "category": "numbers",
+    "meaning": "الرقم ٣.",
+    "usage": "«عندي تلاتة دروس النهارده».",
+    "aliases": [
+      "٣",
+      "ثلاثة"
+    ],
+    "related": [
+      "sign-two",
+      "sign-four"
+    ]
+  },
+  {
+    "id": "sign-four",
+    "word": "أربعة",
+    "category": "numbers",
+    "meaning": "الرقم ٤.",
+    "usage": "«ميعادنا أربعة».",
+    "aliases": [
+      "٤"
+    ],
+    "related": [
+      "sign-three",
+      "sign-five"
+    ]
+  },
+  {
+    "id": "sign-five",
+    "word": "خمسة",
+    "category": "numbers",
+    "meaning": "الرقم ٥. من الأرقام اللي بتظهر كتير في الأسعار والمواعيد.",
+    "usage": "«خمسة جنيه» — الرقم قبل العملة.",
+    "aliases": [
+      "٥"
+    ],
+    "related": [
+      "sign-four",
+      "sign-six"
+    ]
+  },
+  {
+    "id": "sign-six",
+    "word": "ستة",
+    "category": "numbers",
+    "meaning": "الرقم ٦.",
+    "usage": "«الساعة ستة».",
+    "aliases": [
+      "٦"
+    ],
+    "related": [
+      "sign-five",
+      "sign-seven"
+    ]
+  },
+  {
+    "id": "sign-seven",
+    "word": "سبعة",
+    "category": "numbers",
+    "meaning": "الرقم ٧. رقم مهم في أيام الأسبوع.",
+    "usage": "«سبعة أيام في الأسبوع».",
+    "aliases": [
+      "٧"
+    ],
+    "related": [
+      "sign-six",
+      "sign-eight"
+    ]
+  },
+  {
+    "id": "sign-eight",
+    "word": "تمانية",
+    "category": "numbers",
+    "meaning": "الرقم ٨.",
+    "usage": "«الشغل بيبدأ تمانية الصبح».",
+    "aliases": [
+      "٨",
+      "ثمانية"
+    ],
+    "related": [
+      "sign-seven",
+      "sign-nine"
+    ]
+  },
+  {
+    "id": "sign-nine",
+    "word": "تسعة",
+    "category": "numbers",
+    "meaning": "الرقم ٩.",
+    "usage": "«المحاضرة تسعة».",
+    "aliases": [
+      "٩"
+    ],
+    "related": [
+      "sign-eight",
+      "sign-ten"
+    ]
+  },
+  {
+    "id": "sign-ten",
+    "word": "عشرة",
+    "category": "numbers",
+    "meaning": "الرقم ١٠. آخر رقم في المجموعة الأولى.",
+    "usage": "«عشرة دقايق وبعدين نمشي».",
+    "aliases": [
+      "١٠"
+    ],
+    "related": [
+      "sign-nine",
+      "sign-hundred"
+    ]
+  },
+  {
+    "id": "sign-hello",
+    "word": "مرحبا",
+    "category": "greetings",
+    "meaning": "تحية عامة تصلح في أي وقت. من أول الإشارات اللي بيتعلمها الناس.",
+    "usage": "أول ما تقابل حد: مرحبا + ابتسامة.",
+    "aliases": [
+      "أهلاً",
+      "هاي"
+    ],
+    "related": [
+      "sign-goodmorning",
+      "sign-goodevening"
+    ]
+  },
+  {
+    "id": "sign-goodmorning",
+    "word": "صباح الخير",
+    "category": "greetings",
+    "meaning": "تحية الصبح لحد الضهر.",
+    "usage": "الصبح في الشغل: صباح الخير.",
+    "aliases": [],
+    "related": [
+      "sign-hello",
+      "sign-goodevening"
+    ]
+  },
+  {
+    "id": "sign-goodevening",
+    "word": "مساء الخير",
+    "category": "greetings",
+    "meaning": "تحية بعد الضهر لحد بالليل.",
+    "usage": "بعد الضهر: مساء الخير.",
+    "aliases": [],
+    "related": [
+      "sign-hello",
+      "sign-goodmorning"
+    ]
+  },
+  {
+    "id": "sign-howareyou",
+    "word": "إزاي حالك",
+    "category": "greetings",
+    "meaning": "سؤال عن الحال. محتاج رد، مش مجاملة.",
+    "usage": "إزاي حالك؟ — بخير الحمد لله.",
+    "aliases": [
+      "عامل إيه"
+    ],
+    "related": [
+      "sign-fine",
+      "sign-hello"
+    ]
+  },
+  {
+    "id": "sign-fine",
+    "word": "بخير",
+    "category": "greetings",
+    "meaning": "رد إيجابي على السؤال عن الحال.",
+    "usage": "إزاي حالك؟ — بخير.",
+    "aliases": [
+      "الحمد لله"
+    ],
+    "related": [
+      "sign-howareyou",
+      "sign-tired"
+    ]
+  },
+  {
+    "id": "sign-thanks",
+    "word": "شكرًا",
+    "category": "greetings",
+    "meaning": "شكر بعد مساعدة أو خدمة.",
+    "usage": "بعد ما حد يساعدك: شكرًا.",
+    "aliases": [
+      "متشكر"
+    ],
+    "related": [
+      "sign-sorry",
+      "sign-hello"
+    ]
+  },
+  {
+    "id": "sign-sorry",
+    "word": "آسف",
+    "category": "greetings",
+    "meaning": "اعتذار. محتاج نظرة صادقة مع الإشارة.",
+    "usage": "لو غلطت: آسف، مش هتكرر.",
+    "aliases": [
+      "معلش"
+    ],
+    "related": [
+      "sign-thanks",
+      "sign-excuseme"
+    ]
+  },
+  {
+    "id": "sign-excuseme",
+    "word": "لو سمحت",
+    "category": "greetings",
+    "meaning": "تعبير مهذب قبل الطلب أو السؤال.",
+    "usage": "لو سمحت، المحطة فين؟",
+    "aliases": [
+      "من فضلك"
+    ],
+    "related": [
+      "sign-sorry",
+      "sign-help"
+    ]
+  },
+  {
+    "id": "sign-goodbye",
+    "word": "مع السلامة",
+    "category": "greetings",
+    "meaning": "تحية الخروج من المكان.",
+    "usage": "لما تمشي: مع السلامة.",
+    "aliases": [
+      "سلام"
+    ],
+    "related": [
+      "sign-hello",
+      "sign-thanks"
+    ]
+  },
+  {
+    "id": "sign-nicetomeet",
+    "word": "تشرفنا",
+    "category": "greetings",
+    "meaning": "تحية بعد التعارف. بتقفل أول لقاء بلطف.",
+    "usage": "تشرفنا، مع السلامة.",
+    "aliases": [],
+    "related": [
+      "sign-hello",
+      "sign-name"
+    ]
+  },
+  {
+    "id": "sign-mother",
+    "word": "أم",
+    "category": "family",
+    "meaning": "الأم. من أول الكلمات في أي حكاية عن العيلة.",
+    "usage": "أمي بتحب الشاي.",
+    "aliases": [
+      "ماما",
+      "أمي"
+    ],
+    "related": [
+      "sign-father",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-father",
+    "word": "أب",
+    "category": "family",
+    "meaning": "الأب.",
+    "usage": "أبويا بيشتغل في الصيدلية.",
+    "aliases": [
+      "بابا",
+      "أبويا"
+    ],
+    "related": [
+      "sign-mother",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-brother",
+    "word": "أخ",
+    "category": "family",
+    "meaning": "الأخ. بيتوضح كبير أو صغير بإشارة إضافية.",
+    "usage": "عندي أخ كبير.",
+    "aliases": [
+      "أخويا"
+    ],
+    "related": [
+      "sign-sister",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-sister",
+    "word": "أخت",
+    "category": "family",
+    "meaning": "الأخت.",
+    "usage": "أختي الصغيرة بتدرس.",
+    "aliases": [
+      "أختي"
+    ],
+    "related": [
+      "sign-brother",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-family",
+    "word": "عيلة",
+    "category": "family",
+    "meaning": "العيلة كمجموعة.",
+    "usage": "عيلتي خمس أفراد.",
+    "aliases": [
+      "أسرة"
+    ],
+    "related": [
+      "sign-mother",
+      "sign-father"
+    ]
+  },
+  {
+    "id": "sign-son",
+    "word": "ابن",
+    "category": "family",
+    "meaning": "الابن.",
+    "usage": "ده ابني أحمد.",
+    "aliases": [
+      "ولدي"
+    ],
+    "related": [
+      "sign-daughter",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-daughter",
+    "word": "بنت",
+    "category": "family",
+    "meaning": "البنت أو الابنة. الكلمة بتستخدم للابنة وللبنت عمومًا.",
+    "usage": "بنتي في المدرسة.",
+    "aliases": [
+      "ابنتي"
+    ],
+    "related": [
+      "sign-son",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-friend",
+    "word": "صاحب",
+    "category": "family",
+    "meaning": "الصاحب القريب. في فرق بينه وبين مجرد معارف.",
+    "usage": "ده صاحبي محمد.",
+    "aliases": [
+      "صديق"
+    ],
+    "related": [
+      "sign-family",
+      "sign-nicetomeet"
+    ]
+  },
+  {
+    "id": "sign-grandma",
+    "word": "جدة",
+    "category": "family",
+    "meaning": "الجدة، أم الأب أو الأم.",
+    "usage": "جدتي بتعيش في البلد.",
+    "aliases": [
+      "ستي",
+      "تيتا"
+    ],
+    "related": [
+      "sign-family",
+      "sign-mother"
+    ]
+  },
+  {
+    "id": "sign-water",
+    "word": "مياه",
+    "category": "food",
+    "meaning": "المياه. من أهم الكلمات وأولها في أي موقف.",
+    "usage": "عايز مياه لو سمحت.",
+    "aliases": [
+      "ماء"
+    ],
+    "related": [
+      "sign-tea",
+      "sign-food"
+    ]
+  },
+  {
+    "id": "sign-bread",
+    "word": "عيش",
+    "category": "food",
+    "meaning": "العيش، أساس السفرة المصرية.",
+    "usage": "عايز عيش زيادة.",
+    "aliases": [
+      "خبز"
+    ],
+    "related": [
+      "sign-food",
+      "sign-water"
+    ]
+  },
+  {
+    "id": "sign-food",
+    "word": "أكل",
+    "category": "food",
+    "meaning": "الأكل عمومًا.",
+    "usage": "الأكل ده لذيذ.",
+    "aliases": [
+      "طعام"
+    ],
+    "related": [
+      "sign-bread",
+      "sign-delicious"
+    ]
+  },
+  {
+    "id": "sign-tea",
+    "word": "شاي",
+    "category": "food",
+    "meaning": "الشاي. مشروب الضيافة الأساسي.",
+    "usage": "شاي بدون سكر.",
+    "aliases": [],
+    "related": [
+      "sign-coffee",
+      "sign-sugar"
+    ]
+  },
+  {
+    "id": "sign-coffee",
+    "word": "قهوة",
+    "category": "food",
+    "meaning": "القهوة.",
+    "usage": "قهوة، بدون سكر.",
+    "aliases": [],
+    "related": [
+      "sign-tea",
+      "sign-sugar"
+    ]
+  },
+  {
+    "id": "sign-sugar",
+    "word": "سكر",
+    "category": "food",
+    "meaning": "السكر. بيستخدم كتير في التعديل: بدون سكر.",
+    "usage": "شاي بسكر شوية.",
+    "aliases": [],
+    "related": [
+      "sign-tea",
+      "sign-coffee"
+    ]
+  },
+  {
+    "id": "sign-delicious",
+    "word": "لذيذ",
+    "category": "food",
+    "meaning": "مدح الأكل. الوش بيبعتها قبل الإشارة.",
+    "usage": "الأكل ده لذيذ جدًا.",
+    "aliases": [
+      "طعمه حلو"
+    ],
+    "related": [
+      "sign-food",
+      "sign-happy"
+    ]
+  },
+  {
+    "id": "sign-menu",
+    "word": "منيو",
+    "category": "food",
+    "meaning": "قائمة الأكل في المطعم.",
+    "usage": "ممكن المنيو لو سمحت؟",
+    "aliases": [
+      "قائمة"
+    ],
+    "related": [
+      "sign-restaurant",
+      "sign-order"
+    ]
+  },
+  {
+    "id": "sign-bill",
+    "word": "حساب",
+    "category": "food",
+    "meaning": "الفاتورة في المطعم أو الكافيه.",
+    "usage": "الحساب لو سمحت.",
+    "aliases": [
+      "فاتورة"
+    ],
+    "related": [
+      "sign-restaurant",
+      "sign-money"
+    ]
+  },
+  {
+    "id": "sign-order",
+    "word": "طلب",
+    "category": "food",
+    "meaning": "اللي طلبته في مطعم أو كافيه.",
+    "usage": "طلبي قهوة سادة.",
+    "aliases": [],
+    "related": [
+      "sign-menu",
+      "sign-bill"
+    ]
+  },
+  {
+    "id": "sign-happy",
+    "word": "مبسوط",
+    "category": "feelings",
+    "meaning": "الفرح والرضا.",
+    "usage": "أنا مبسوط النهارده.",
+    "aliases": [
+      "فرحان"
+    ],
+    "related": [
+      "sign-sad",
+      "sign-excited"
+    ]
+  },
+  {
+    "id": "sign-sad",
+    "word": "زعلان",
+    "category": "feelings",
+    "meaning": "الحزن أو الزعل.",
+    "usage": "أنا زعلان من الكلام ده.",
+    "aliases": [
+      "حزين"
+    ],
+    "related": [
+      "sign-happy",
+      "sign-upset"
+    ]
+  },
+  {
+    "id": "sign-afraid",
+    "word": "خايف",
+    "category": "feelings",
+    "meaning": "الخوف.",
+    "usage": "أنا خايف من الامتحان.",
+    "aliases": [],
+    "related": [
+      "sign-upset",
+      "sign-happy"
+    ]
+  },
+  {
+    "id": "sign-upset",
+    "word": "متضايق",
+    "category": "feelings",
+    "meaning": "ضيق أو انزعاج بسيط.",
+    "usage": "متضايق شوية من الشغل.",
+    "aliases": [
+      "منزعج"
+    ],
+    "related": [
+      "sign-sad",
+      "sign-tired"
+    ]
+  },
+  {
+    "id": "sign-excited",
+    "word": "متحمس",
+    "category": "feelings",
+    "meaning": "الحماس لحدث أو فكرة.",
+    "usage": "متحمس جدًا للسفر.",
+    "aliases": [],
+    "related": [
+      "sign-happy"
+    ]
+  },
+  {
+    "id": "sign-tired",
+    "word": "تعبان",
+    "category": "feelings",
+    "meaning": "تعب جسدي أو نفسي.",
+    "usage": "تعبان، مش نمت كويس.",
+    "aliases": [
+      "مرهق"
+    ],
+    "related": [
+      "sign-upset",
+      "sign-sleep"
+    ]
+  },
+  {
+    "id": "sign-angry",
+    "word": "غضبان",
+    "category": "feelings",
+    "meaning": "الغضب. الإشارة بتحتاج وش واضح من غير مبالغة.",
+    "usage": "أنا غضبان من الموقف ده.",
+    "aliases": [
+      "متغاظ"
+    ],
+    "related": [
+      "sign-upset",
+      "sign-sad"
+    ]
+  },
+  {
+    "id": "sign-thankful",
+    "word": "ممتن",
+    "category": "feelings",
+    "meaning": "الامتنان لشخص عمل حاجة مهمة.",
+    "usage": "أنا ممتن لمساعدتك.",
+    "aliases": [
+      "شاكر"
+    ],
+    "related": [
+      "sign-thanks"
+    ]
+  },
+  {
+    "id": "sign-proud",
+    "word": "فخور",
+    "category": "feelings",
+    "meaning": "الفخر بإنجاز.",
+    "usage": "فخور إني خلصت المستوى الأول.",
+    "aliases": [],
+    "related": [
+      "sign-happy",
+      "sign-excited"
+    ]
+  },
+  {
+    "id": "sign-home",
+    "word": "بيت",
+    "category": "places",
+    "meaning": "البيت أو المنزل.",
+    "usage": "أنا في البيت دلوقتي.",
+    "aliases": [
+      "منزل"
+    ],
+    "related": [
+      "sign-room",
+      "sign-family"
+    ]
+  },
+  {
+    "id": "sign-school",
+    "word": "مدرسة",
+    "category": "places",
+    "meaning": "المدرسة.",
+    "usage": "المدرسة قريبة من هنا.",
+    "aliases": [],
+    "related": [
+      "sign-university",
+      "sign-lesson"
+    ]
+  },
+  {
+    "id": "sign-university",
+    "word": "جامعة",
+    "category": "places",
+    "meaning": "الجامعة.",
+    "usage": "بروح الجامعة بالباص.",
+    "aliases": [
+      "كلية"
+    ],
+    "related": [
+      "sign-school",
+      "sign-lecture"
+    ]
+  },
+  {
+    "id": "sign-hospital",
+    "word": "مستشفى",
+    "category": "places",
+    "meaning": "المستشفى.",
+    "usage": "المستشفى فين؟",
+    "aliases": [],
+    "related": [
+      "sign-doctor",
+      "sign-emergency"
+    ]
+  },
+  {
+    "id": "sign-market",
+    "word": "سوق",
+    "category": "places",
+    "meaning": "السوق، مكان الشراء.",
+    "usage": "رايح السوق بكرة.",
+    "aliases": [],
+    "related": [
+      "sign-price",
+      "sign-money"
+    ]
+  },
+  {
+    "id": "sign-street",
+    "word": "شارع",
+    "category": "places",
+    "meaning": "الشارع.",
+    "usage": "الشارع ده فيه صيدلية.",
+    "aliases": [],
+    "related": [
+      "sign-pharmacy",
+      "sign-right"
+    ]
+  },
+  {
+    "id": "sign-pharmacy",
+    "word": "صيدلية",
+    "category": "places",
+    "meaning": "الصيدلية.",
+    "usage": "أقرب صيدلية فين؟",
+    "aliases": [],
+    "related": [
+      "sign-medicine",
+      "sign-hospital"
+    ]
+  },
+  {
+    "id": "sign-restaurant",
+    "word": "مطعم",
+    "category": "places",
+    "meaning": "المطعم.",
+    "usage": "فيه مطعم حلو هنا؟",
+    "aliases": [],
+    "related": [
+      "sign-menu",
+      "sign-bill"
+    ]
+  },
+  {
+    "id": "sign-station",
+    "word": "محطة",
+    "category": "places",
+    "meaning": "محطة المواصلات.",
+    "usage": "المحطة الجاية فين؟",
+    "aliases": [],
+    "related": [
+      "sign-bus",
+      "sign-metro"
+    ]
+  },
+  {
+    "id": "sign-eat",
+    "word": "ياكل",
+    "category": "verbs",
+    "meaning": "فعل الأكل.",
+    "usage": "أنا هآكل بعد شوية.",
+    "aliases": [
+      "يأكل"
+    ],
+    "related": [
+      "sign-drink",
+      "sign-food"
+    ]
+  },
+  {
+    "id": "sign-drink",
+    "word": "يشرب",
+    "category": "verbs",
+    "meaning": "فعل الشرب.",
+    "usage": "عايز أشرب حاجة.",
+    "aliases": [],
+    "related": [
+      "sign-eat",
+      "sign-water"
+    ]
+  },
+  {
+    "id": "sign-go",
+    "word": "يروح",
+    "category": "verbs",
+    "meaning": "فعل الذهاب.",
+    "usage": "أنا رايح الشغل.",
+    "aliases": [
+      "يذهب"
+    ],
+    "related": [
+      "sign-come",
+      "sign-straight"
+    ]
+  },
+  {
+    "id": "sign-come",
+    "word": "يجي",
+    "category": "verbs",
+    "meaning": "فعل المجيء.",
+    "usage": "تعالى عندنا بكرة.",
+    "aliases": [
+      "يأتي"
+    ],
+    "related": [
+      "sign-go",
+      "sign-wait"
+    ]
+  },
+  {
+    "id": "sign-work",
+    "word": "يشتغل",
+    "category": "verbs",
+    "meaning": "فعل العمل أو الدراسة.",
+    "usage": "بيشتغل من الصبح.",
+    "aliases": [
+      "يعمل"
+    ],
+    "related": [
+      "sign-work-n",
+      "sign-meeting"
+    ]
+  },
+  {
+    "id": "sign-learn",
+    "word": "يتعلم",
+    "category": "verbs",
+    "meaning": "فعل التعلم.",
+    "usage": "بتعلم إشارة كل يوم.",
+    "aliases": [
+      "يدرس"
+    ],
+    "related": [
+      "sign-lesson",
+      "sign-school"
+    ]
+  },
+  {
+    "id": "sign-ask",
+    "word": "يسأل",
+    "category": "verbs",
+    "meaning": "فعل السؤال.",
+    "usage": "ممكن أسأل سؤال؟",
+    "aliases": [],
+    "related": [
+      "sign-answer",
+      "sign-question"
+    ]
+  },
+  {
+    "id": "sign-answer",
+    "word": "يجاوب",
+    "category": "verbs",
+    "meaning": "فعل الرد على سؤال.",
+    "usage": "جاوب على السؤال لو سمحت.",
+    "aliases": [
+      "يرد"
+    ],
+    "related": [
+      "sign-ask",
+      "sign-question"
+    ]
+  },
+  {
+    "id": "sign-help",
+    "word": "يساعد",
+    "category": "verbs",
+    "meaning": "فعل المساعدة.",
+    "usage": "ممكن تساعدني؟",
+    "aliases": [
+      "يساند"
+    ],
+    "related": [
+      "sign-excuseme",
+      "sign-emergency"
+    ]
+  },
+  {
+    "id": "sign-wait",
+    "word": "يستنى",
+    "category": "verbs",
+    "meaning": "فعل الانتظار.",
+    "usage": "استنى شوية لو سمحت.",
+    "aliases": [
+      "ينتظر"
+    ],
+    "related": [
+      "sign-come",
+      "sign-time"
+    ]
+  },
+  {
+    "id": "sign-today",
+    "word": "النهارده",
+    "category": "daily",
+    "meaning": "اليوم الحالي.",
+    "usage": "النهارده عندي درس.",
+    "aliases": [
+      "اليوم"
+    ],
+    "related": [
+      "sign-yesterday",
+      "sign-tomorrow"
+    ]
+  },
+  {
+    "id": "sign-yesterday",
+    "word": "امبارح",
+    "category": "daily",
+    "meaning": "اليوم اللي فات.",
+    "usage": "امبارح رحت السوق.",
+    "aliases": [
+      "أمس"
+    ],
+    "related": [
+      "sign-today",
+      "sign-tomorrow"
+    ]
+  },
+  {
+    "id": "sign-tomorrow",
+    "word": "بكرة",
+    "category": "daily",
+    "meaning": "اليوم الجاي.",
+    "usage": "بكرة عندي امتحان.",
+    "aliases": [
+      "غدًا"
+    ],
+    "related": [
+      "sign-today",
+      "sign-yesterday"
+    ]
+  },
+  {
+    "id": "sign-time",
+    "word": "وقت",
+    "category": "daily",
+    "meaning": "الوقت عمومًا.",
+    "usage": "مش عندي وقت دلوقتي.",
+    "aliases": [],
+    "related": [
+      "sign-hour",
+      "sign-day"
+    ]
+  },
+  {
+    "id": "sign-hour",
+    "word": "ساعة",
+    "category": "daily",
+    "meaning": "الساعة كوحدة وقت أو كجهاز.",
+    "usage": "الساعة كام؟",
+    "aliases": [],
+    "related": [
+      "sign-time",
+      "sign-day"
+    ]
+  },
+  {
+    "id": "sign-day",
+    "word": "يوم",
+    "category": "daily",
+    "meaning": "اليوم كوحدة زمن.",
+    "usage": "كل يوم بتعلم حاجة جديدة.",
+    "aliases": [],
+    "related": [
+      "sign-week",
+      "sign-time"
+    ]
+  },
+  {
+    "id": "sign-week",
+    "word": "أسبوع",
+    "category": "daily",
+    "meaning": "سبعة أيام.",
+    "usage": "الأسبوع الجاي هبدأ مستوى جديد.",
+    "aliases": [],
+    "related": [
+      "sign-day",
+      "sign-month"
+    ]
+  },
+  {
+    "id": "sign-month",
+    "word": "شهر",
+    "category": "daily",
+    "meaning": "الشهر في التقويم.",
+    "usage": "الشهر ده فيه امتحانات.",
+    "aliases": [],
+    "related": [
+      "sign-week",
+      "sign-year"
+    ]
+  },
+  {
+    "id": "sign-year",
+    "word": "سنة",
+    "category": "daily",
+    "meaning": "السنة.",
+    "usage": "بقالي سنة بتعلم.",
+    "aliases": [
+      "عام"
+    ],
+    "related": [
+      "sign-month",
+      "sign-birthday"
+    ]
+  },
+  {
+    "id": "sign-money",
+    "word": "فلوس",
+    "category": "daily",
+    "meaning": "الفلوس عمومًا.",
+    "usage": "معايا فلوس كفاية.",
+    "aliases": [
+      "نقود"
+    ],
+    "related": [
+      "sign-price",
+      "sign-bill"
+    ]
+  },
+  {
+    "id": "sign-emergency",
+    "word": "طوارئ",
+    "category": "emergency",
+    "meaning": "موقف طارئ محتاج تدخل سريع.",
+    "usage": "ده موقف طوارئ، ساعدني.",
+    "aliases": [
+      "حالة طارئة"
+    ],
+    "related": [
+      "sign-help",
+      "sign-ambulance"
+    ]
+  },
+  {
+    "id": "sign-ambulance",
+    "word": "إسعاف",
+    "category": "emergency",
+    "meaning": "عربية الإسعاف.",
+    "usage": "محتاج إسعاف بسرعة.",
+    "aliases": [],
+    "related": [
+      "sign-emergency",
+      "sign-hospital"
+    ]
+  },
+  {
+    "id": "sign-police",
+    "word": "شرطة",
+    "category": "emergency",
+    "meaning": "الشرطة، في مواقف الأمان.",
+    "usage": "ممكن نتصل بالشرطة؟",
+    "aliases": [],
+    "related": [
+      "sign-emergency"
+    ]
+  },
+  {
+    "id": "sign-doctor",
+    "word": "دكتور",
+    "category": "emergency",
+    "meaning": "الطبيب.",
+    "usage": "عايز أشوف دكتور.",
+    "aliases": [
+      "طبيب"
+    ],
+    "related": [
+      "sign-hospital",
+      "sign-pain"
+    ]
+  },
+  {
+    "id": "sign-pain",
+    "word": "وجع",
+    "category": "emergency",
+    "meaning": "الألم. بيحتاج تحديد المكان والشدة.",
+    "usage": "راسي بيوجعني.",
+    "aliases": [
+      "ألم"
+    ],
+    "related": [
+      "sign-doctor",
+      "sign-medicine"
+    ]
+  },
+  {
+    "id": "sign-medicine",
+    "word": "دوا",
+    "category": "emergency",
+    "meaning": "الدواء.",
+    "usage": "الدوا ده كام مرة في اليوم؟",
+    "aliases": [
+      "دواء"
+    ],
+    "related": [
+      "sign-pharmacy",
+      "sign-pain"
+    ]
+  },
+  {
+    "id": "sign-fever",
+    "word": "سخونة",
+    "category": "emergency",
+    "meaning": "ارتفاع درجة الحرارة.",
+    "usage": "عندي سخونة من امبارح.",
+    "aliases": [
+      "حرارة"
+    ],
+    "related": [
+      "sign-pain",
+      "sign-doctor"
+    ]
+  },
+  {
+    "id": "sign-danger",
+    "word": "خطر",
+    "category": "emergency",
+    "meaning": "تحذير من خطر.",
+    "usage": "خطر، ابعد عن المكان.",
+    "aliases": [
+      "تحذير"
+    ],
+    "related": [
+      "sign-emergency",
+      "sign-help"
+    ]
+  },
+  {
+    "id": "sign-bus",
+    "word": "أتوبيس",
+    "category": "daily",
+    "meaning": "الأتوبيس.",
+    "usage": "بروح الجامعة بالأتوبيس.",
+    "aliases": [
+      "باص"
+    ],
+    "related": [
+      "sign-metro",
+      "sign-station"
+    ]
+  },
+  {
+    "id": "sign-metro",
+    "word": "مترو",
+    "category": "daily",
+    "meaning": "المترو.",
+    "usage": "المترو أسرع من الأتوبيس.",
+    "aliases": [],
+    "related": [
+      "sign-bus",
+      "sign-station"
+    ]
+  },
+  {
+    "id": "sign-ticket",
+    "word": "تذكرة",
+    "category": "daily",
+    "meaning": "تذكرة المواصلات أو الحدث.",
+    "usage": "تذكرة لاتنين لو سمحت.",
+    "aliases": [],
+    "related": [
+      "sign-bus",
+      "sign-money"
+    ]
+  },
+  {
+    "id": "sign-price",
+    "word": "سعر",
+    "category": "daily",
+    "meaning": "السعر أو الثمن.",
+    "usage": "السعر ده غالي شوية.",
+    "aliases": [
+      "ثمن",
+      "بكام"
+    ],
+    "related": [
+      "sign-money",
+      "sign-market"
+    ]
+  },
+  {
+    "id": "sign-right",
+    "word": "يمين",
+    "category": "places",
+    "meaning": "اتجاه اليمين.",
+    "usage": "الصيدلية على اليمين.",
+    "aliases": [],
+    "related": [
+      "sign-left",
+      "sign-straight"
+    ]
+  },
+  {
+    "id": "sign-left",
+    "word": "شمال",
+    "category": "places",
+    "meaning": "اتجاه الشمال.",
+    "usage": "المسجد على الشمال.",
+    "aliases": [],
+    "related": [
+      "sign-right",
+      "sign-straight"
+    ]
+  },
+  {
+    "id": "sign-straight",
+    "word": "على طول",
+    "category": "places",
+    "meaning": "الاستمرار في نفس الاتجاه.",
+    "usage": "على طول وبعدين يمين.",
+    "aliases": [
+      "مستقيم"
+    ],
+    "related": [
+      "sign-right",
+      "sign-left"
+    ]
+  },
+  {
+    "id": "sign-lesson",
+    "word": "درس",
+    "category": "daily",
+    "meaning": "الدرس أو الحصة.",
+    "usage": "الدرس ده سهل.",
+    "aliases": [
+      "حصة"
+    ],
+    "related": [
+      "sign-learn",
+      "sign-school"
+    ]
+  },
+  {
+    "id": "sign-exam",
+    "word": "امتحان",
+    "category": "daily",
+    "meaning": "الامتحان.",
+    "usage": "الامتحان بكرة الصبح.",
+    "aliases": [
+      "اختبار"
+    ],
+    "related": [
+      "sign-lesson",
+      "sign-school"
+    ]
+  },
+  {
+    "id": "sign-question",
+    "word": "سؤال",
+    "category": "daily",
+    "meaning": "السؤال.",
+    "usage": "عندي سؤال لو سمحت.",
+    "aliases": [],
+    "related": [
+      "sign-ask",
+      "sign-answer"
+    ]
+  },
+  {
+    "id": "sign-lecture",
+    "word": "محاضرة",
+    "category": "daily",
+    "meaning": "المحاضرة في الجامعة.",
+    "usage": "المحاضرة الساعة تسعة.",
+    "aliases": [],
+    "related": [
+      "sign-university",
+      "sign-lesson"
+    ]
+  },
+  {
+    "id": "sign-meeting",
+    "word": "اجتماع",
+    "category": "daily",
+    "meaning": "اجتماع عمل.",
+    "usage": "عندي اجتماع بعد شوية.",
+    "aliases": [],
+    "related": [
+      "sign-work-n",
+      "sign-manager"
+    ]
+  },
+  {
+    "id": "sign-work-n",
+    "word": "شغل",
+    "category": "daily",
+    "meaning": "الشغل أو الوظيفة.",
+    "usage": "بروح الشغل الصبح.",
+    "aliases": [
+      "وظيفة"
+    ],
+    "related": [
+      "sign-meeting",
+      "sign-manager"
+    ]
+  },
+  {
+    "id": "sign-manager",
+    "word": "مدير",
+    "category": "daily",
+    "meaning": "المدير أو صاحب القرار.",
+    "usage": "ممكن أشوف المدير؟",
+    "aliases": [
+      "رئيس"
+    ],
+    "related": [
+      "sign-meeting",
+      "sign-work-n"
+    ]
+  },
+  {
+    "id": "sign-name",
+    "word": "اسم",
+    "category": "daily",
+    "meaning": "الاسم. أول حاجة بتهجّيها.",
+    "usage": "اسمك إيه؟",
+    "aliases": [],
+    "related": [
+      "sign-nicetomeet",
+      "sign-alif"
+    ]
+  },
+  {
+    "id": "sign-room",
+    "word": "أوضة",
+    "category": "daily",
+    "meaning": "الغرفة.",
+    "usage": "أوضتي في الدور التاني.",
+    "aliases": [
+      "غرفة"
+    ],
+    "related": [
+      "sign-home",
+      "sign-kitchen"
+    ]
+  },
+  {
+    "id": "sign-kitchen",
+    "word": "مطبخ",
+    "category": "daily",
+    "meaning": "المطبخ.",
+    "usage": "المطبخ فين؟",
+    "aliases": [],
+    "related": [
+      "sign-room",
+      "sign-home"
+    ]
+  },
+  {
+    "id": "sign-sleep",
+    "word": "ينام",
+    "category": "daily",
+    "meaning": "فعل النوم.",
+    "usage": "بنام بدري.",
+    "aliases": [
+      "يرقد"
+    ],
+    "related": [
+      "sign-tired",
+      "sign-wake"
+    ]
+  },
+  {
+    "id": "sign-wake",
+    "word": "يصحي",
+    "category": "daily",
+    "meaning": "فعل الاستيقاظ.",
+    "usage": "بصحى الساعة سبعة.",
+    "aliases": [
+      "يستيقظ"
+    ],
+    "related": [
+      "sign-sleep",
+      "sign-day"
+    ]
+  },
+  {
+    "id": "sign-birthday",
+    "word": "عيد ميلاد",
+    "category": "daily",
+    "meaning": "عيد الميلاد.",
+    "usage": "كل سنة وإنت طيب، عيد ميلاد سعيد.",
+    "aliases": [
+      "ميلاد"
+    ],
+    "related": [
+      "sign-year",
+      "sign-happy"
+    ]
+  },
+  {
+    "id": "sign-hundred",
+    "word": "مية",
+    "category": "numbers",
+    "meaning": "الرقم ١٠٠.",
+    "usage": "مية جنيه كفاية.",
+    "aliases": [
+      "مئة"
+    ],
+    "related": [
+      "sign-ten",
+      "sign-money"
+    ]
+  }
+]

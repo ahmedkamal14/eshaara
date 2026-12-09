@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "signLanguage": "لغة الإشارة المصرية",
+  "signLanguageEnglish": "Egyptian Sign Language (ESL)",
+  "policy": "أي صورة إشارة في التطبيق لازم تكون متصوّرة ومتأكد منها من مصدر مصري موثّق: مدرّس لغة إشارة مصرية، أو جمعية للصم في مصر، أو شخص أصم مصري. ممنوع نستخدم صور إشارات من لغة إشارة تانية (زي الأمريكية أو البريطانية) أو نألّف حركة من عندنا.",
+  "baseUrl": "",
+  "imagePath": "media/signs/{id}.jpg",
+  "imageAltPath": "media/signs/{id}.alt.txt",
+  "creditPath": "media/signs/{id}.credit.json",
+  "imageTypes": ["image/jpeg", "image/png", "image/webp"],
+  "video": {
+    "enabled": false,
+    "note": "الفيديو مؤجّل بطلب المستخدم في النسخة الأولى. البيانات جاهزة له: videoPath و verified[].videoPath، ولما يتفعّل هيظهر مشغّل فيديو في نفس مكان الصورة من غير تعديل في الكومبوننتس.",
+    "path": "media/signs/{id}.mp4",
+    "posterPath": "media/signs/{id}.poster.jpg",
+    "captionsPath": "media/signs/{id}.vtt",
+    "playbackSpeeds": [0.5, 0.75, 1, 1.25]
+  },
+  "verified": {},
+  "placeholderLabel": "الصورة الموثّقة لسه مش متاحة",
+  "placeholderHint": "الإشارة دي محتاجة صورة أو فيديو متصوّر ومتأكد منه من مختص لغة إشارة مصرية. لحد ما يتوفر، التطبيق بيعرض الكلمة ومعناها وطريقة استخدامها في جملة، ومش بيدّعي إن فيه حركة موثّقة.",
+  "verificationSteps": [
+    "تصوير الإشارة لمدرّس أو شخص أصم مصري، بإضاءة واضحة وخلفية سادة.",
+    "مراجعة الإشارة من شخصين على الأقل من مجتمع الصم المصري.",
+    "تسجيل بيانات المراجعة في ملف data/media-config.json تحت verified.",
+    "رفع الصورة على التخزين أو في public/media/signs، وكتابة المعرّف في الإعداد.",
+    "مراجعة أي تمرين بيعتمد على الصورة قبل ما يظهر للمتعلمين."
+  ],
+  "verifiedEntryExample": {
+    "image": "media/signs/greeting-hello.jpg",
+    "alt": "وصف الصورة للقارئ الشاشي",
+    "verifiedBy": "اسم المراجع وجهته",
+    "verifiedAt": "2026-01-01",
+    "sourceUrl": "رابط المصدر",
+    "dialect": "مصري - القاهرة",
+    "videoPath": null
+  }
+}
