@@ -19,13 +19,18 @@ export function SignMedia({
 }) {
   const media = resolveMedia(id);
   const [open, setOpen] = useState(false);
-  const heights = { sm: "h-28", md: "h-40", lg: "h-56" };
+  const heights = { sm: "aspect-[4/3]", md: "aspect-[4/3]", lg: "aspect-[4/3]" };
 
   if (media.verified) {
     return (
       <figure className={cn("overflow-hidden rounded-2xl border border-leaf-400/40 bg-white", className)}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={media.src} alt={media.alt} className={cn("w-full object-cover", heights[size])} loading="lazy" />
+        <img
+          src={media.src}
+          alt={media.alt}
+          className={cn("w-full bg-surface object-contain", heights[size])}
+          loading="lazy"
+        />
         <figcaption className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-[11px] text-muted">
           <span className="inline-flex items-center gap-1 font-bold text-leaf-600">
             <DynamicIcon name="shield" className="h-3.5 w-3.5" />
