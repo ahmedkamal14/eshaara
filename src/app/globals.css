@@ -107,3 +107,16 @@ input[type="number"]::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
+
+/* حلقة الإشارة: مفيش أي أدوات تحكم أو أيقونات من المتصفح فوق الفيديو */
+.sign-loop video {
+  pointer-events: none;
+}
+.sign-loop video::-webkit-media-controls,
+.sign-loop video::-webkit-media-controls-enclosure,
+.sign-loop video::-webkit-media-controls-panel,
+.sign-loop video::-webkit-media-controls-overlay-play-button,
+.sign-loop video::-internal-media-controls-overlay-cast-button {
+  display: none !important;
+  -webkit-appearance: none;
+}

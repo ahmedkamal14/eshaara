@@ -10,7 +10,7 @@ const OUT = path.join(process.cwd(), "out");
 const SHOTS = path.join(process.cwd(), "screenshots");
 const PORT = 4323;
 const O = `http://127.0.0.1:${PORT}`;
-const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webmanifest": "application/manifest+json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8" };
+const MIME = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webmanifest": "application/manifest+json", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4", ".woff2": "font/woff2", ".txt": "text/plain; charset=utf-8" };
 
 const server = http.createServer(async (req, res) => {
   let f = path.join(OUT, decodeURIComponent(new URL(req.url, O).pathname));
@@ -35,17 +35,19 @@ await page.waitForTimeout(900);
 const imgs = page.locator('img[src*="/media/signs/"]');
 const count = await imgs.count();
 rec("القاموس: صور حقيقية ظاهرة في قسم الأرقام", count >= 10, `${count} صورة`);
-await page.evaluate(async () => {
-  for (let y = 0; y < document.body.scrollHeight; y += 600) {
-    window.scrollTo(0, y);
-    await new Promise((r) => setTimeout(r, 120));
+const loaded = await page.evaluate(async () => {
+  const imgs = Array.from(document.querySelectorAll('img[src*="/media/signs/"]'));
+  for (const im of imgs) {
+    im.scrollIntoView({ block: "center" });
+    await new Promise((r) => setTimeout(r, 80));
+  }
+  const deadline = Date.now() + 10000;
+  while (Date.now() < deadline && !imgs.every((i) => i.complete && i.naturalWidth > 0)) {
+    await new Promise((r) => setTimeout(r, 150));
   }
   window.scrollTo(0, 0);
+  return imgs.filter((i) => i.naturalWidth > 0).length;
 });
-await page.waitForTimeout(1200);
-const loaded = await page.evaluate(() =>
-  Array.from(document.querySelectorAll('img[src*="/media/signs/"]')).filter((i) => i.naturalWidth > 0).length,
-);
 rec("الصور الظاهرة اتحمّلت فعلًا (naturalWidth>0)", loaded >= Math.min(8, count) && count > 0, `${loaded}/${count} ظاهرة (lazy loading بيكمّل مع السكرول)`);
 
 // كل ملفات الصور موجودة وبتفك صح على السيرفر (مش بس الظاهرة)
@@ -70,7 +72,7 @@ await page.goto(`${O}/dictionary`, { waitUntil: "networkidle" });
 const searchBox = page.locator('input[placeholder^="ابحث"]').first();
 await searchBox.fill("شكرًا");
 await page.waitForTimeout(900);
-const wordImgs = await page.locator('img[src*="/media/signs/"]').count();
+const wordImgs = await page.locator('img[src*="/media/signs/"], video[src*="/media/signs/"]').count();
 const wordCredit = await page.locator("figcaption").first().innerText().catch(() => "");
 rec("القاموس: صورة كلمة من مجموعة الكلمات ظاهرة", wordImgs > 0, `${wordImgs} صورة`);
 rec("توثيق الكلمة بيسجل بيان الرافع", /Local Egyptians|Eslam Ezzat/.test(wordCredit) || wordCredit.length > 0, wordCredit.slice(0, 50));
@@ -81,7 +83,7 @@ await page.goto(`${O}/dictionary`, { waitUntil: "networkidle" });
 const alphaBtn = page.locator("button").filter({ hasText: "الحروف" }).first();
 if (await alphaBtn.count()) await alphaBtn.click();
 await page.waitForTimeout(900);
-const alphaImgs = await page.locator('img[src*="/media/signs/"]').count();
+const alphaImgs = await page.locator('img[src*="/media/signs/"], video[src*="/media/signs/"]').count();
 const alphaCredit = await page.locator("figcaption").first().innerText().catch(() => "");
 rec("القاموس: كل الحروف ليها صور (٢٩ حرف)", alphaImgs >= 29, `${alphaImgs} صورة`);
 rec("توثيق الحرف بينسب وحدة الصم في القاهرة القديمة", /oldcairodeafunit|مصر القديمة/.test(alphaCredit), alphaCredit.slice(0, 60));
@@ -104,7 +106,34 @@ rec("الإعدادات: مصادر الصور مذكورة بالاسم", /Old 
 rec("الإعدادات: عدد صور وحدة الصم مكتوب (٧٧)", /77 صورة/.test(sourcesText), (sourcesText.match(/\d+ صورة/g) || []).join(", "));
 const sourceHrefs = await page.$$eval("#media a", (as) => as.map((a) => a.getAttribute("href") || ""));
 rec("الإعدادات: لينكات المصادر موجودة", sourceHrefs.some((h) => h.includes("oldcairodeafunit.github.io")) && sourceHrefs.some((h) => h.includes("kaggle.com")), sourceHrefs.length + " لينك");
+rec(
+  "الإعدادات: القنوات الجديدة مذكورة بعددها",
+  /القاموس الإشاري/.test(sourcesText) && /مقاطع/.test(sourcesText),
+  (sourcesText.match(/\d+ مقاطع/g) || []).join(", "),
+);
 await page.screenshot({ path: path.join(SHOTS, "media-sources.png"), fullPage: false });
+
+await page.goto(`${O}/dictionary`, { waitUntil: "networkidle" });
+await page.locator('input[type="search"], input').first().fill("قهوة");
+await page.waitForTimeout(1000);
+const newCard = await page.evaluate(() => {
+  const fig = document.querySelector("figure");
+  if (!fig) return null;
+  const v = fig.querySelector("video");
+  const a = fig.querySelector("figcaption a");
+  return { video: v ? v.getAttribute("src") : null, href: a ? a.getAttribute("href") : null, credit: a ? a.textContent.trim() : null };
+});
+rec("كارت دفعة ١: المقطع موجود في الكارت", !!newCard && /sign-coffee\.mp4$/.test(newCard.video || ""), newCard ? String(newCard.video) : "مفيش");
+rec("كارت دفعة ١: الكريدت لينك للفيديو الأصلي", !!newCard && /youtube\.com\/watch\?v=/.test(newCard.href || ""), newCard ? String(newCard.href) : "مفيش");
+const playState = await page.evaluate(async () => {
+  const v = document.querySelector("figure video");
+  if (!v) return null;
+  await v.play().catch(() => {});
+  await new Promise((r) => setTimeout(r, 700));
+  return { paused: v.paused, t: Number(v.currentTime.toFixed(2)), dur: Number((v.duration || 0).toFixed(2)) };
+});
+rec("كارت دفعة ١: المقطع بيشتغل فعلًا", !!playState && !playState.paused && playState.t > 0, JSON.stringify(playState));
+await page.screenshot({ path: path.join(SHOTS, "media-batch1-card.png") });
 
 // درس فيه أرقام
 const lessons = JSON.parse(await fsp.readFile(path.join(process.cwd(), "data", "lessons", "level-1.json"), "utf8"));

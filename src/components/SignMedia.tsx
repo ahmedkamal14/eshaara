@@ -1,10 +1,178 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Badge } from "@/components/ui";
 import { DynamicIcon } from "@/components/icons";
 import { resolveMedia } from "@/lib/media";
 import { cn } from "@/lib/utils";
+
+/**
+ * حلقة الإشارة.
+ * - بتظهر في الشاشة الأول (lazy) وبعدها بنحاول نشغّلها لوحدها.
+ * - لو المتصفح رافض التشغيل التلقائي (زي Low Power Mode على iOS) بنعرض زرار تشغيل،
+ *   ودوسة على الصورة بتشغّل الحلقة من غير ما تفتح الكارت.
+ * - البوستر هو الصورة الثابتة، فالكارت مش بيبقى فاضي أبدًا.
+ */
+function SignLoop({
+  src,
+  poster,
+  alt,
+  className,
+}: {
+  src: string;
+  poster: string;
+  alt: string;
+  className?: string;
+}) {
+  const holder = useRef<HTMLDivElement | null>(null);
+  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [visible, setVisible] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [playing, setPlaying] = useState(false);
+  const [needsTap, setNeedsTap] = useState(false);
+  const [affordance, setAffordance] = useState(false);
+
+  useEffect(() => {
+    const el = holder.current;
+    if (!el) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setVisible(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVisible(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "240px 0px" },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+
+  /* بنتابع حالة الفيديو نفسها (مش مجرد محاولة تشغيل واحدة)، عشان لو المتصفح
+     رفض التشغيل التلقائي أو وقّف الحلقة، زرار التشغيل يرجع يظهر. */
+  useEffect(() => {
+    if (!visible) return;
+    const v = videoRef.current;
+    if (!v) return;
+    const sync = () => setPlaying(!v.paused && !v.ended);
+    v.addEventListener("play", sync);
+    v.addEventListener("playing", sync);
+    v.addEventListener("pause", sync);
+    v.addEventListener("ended", sync);
+    v.addEventListener("emptied", sync);
+    sync();
+    const attempt = v.play();
+    if (attempt && typeof attempt.catch === "function") {
+      attempt.catch(() => {
+        setPlaying(false);
+        setNeedsTap(true);
+      });
+    }
+    const poll = window.setInterval(sync, 400);
+    return () => {
+      v.removeEventListener("play", sync);
+      v.removeEventListener("playing", sync);
+      v.removeEventListener("pause", sync);
+      v.removeEventListener("ended", sync);
+      v.removeEventListener("emptied", sync);
+      window.clearInterval(poll);
+    };
+  }, [visible]);
+
+  /* الزرار بيظهر بعد لحظة سكون قصيرة، عشان مايومضش في الكروت اللي بتشتغل عادي. */
+  useEffect(() => {
+    if (playing) {
+      setAffordance(false);
+      return;
+    }
+    const t = window.setTimeout(() => setAffordance(true), 400);
+    return () => window.clearTimeout(t);
+  }, [playing]);
+
+  const playNow = useCallback(
+    (event?: { preventDefault: () => void; stopPropagation: () => void }) => {
+      event?.preventDefault();
+      event?.stopPropagation();
+      const v = videoRef.current;
+      if (!v) return;
+      const p = v.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => {
+          setPlaying(false);
+          setNeedsTap(true);
+        });
+      }
+    },
+    [],
+  );
+
+  if (failed) {
+    return (
+      <div ref={holder} className={cn("relative w-full bg-surface", className)}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={poster} alt={alt} className="h-full w-full object-contain" loading="lazy" />
+      </div>
+    );
+  }
+
+  return (
+    <div
+      ref={holder}
+      className={cn("sign-loop relative w-full cursor-pointer bg-surface", className)}
+      onClick={playNow}
+      role="presentation"
+    >
+      {visible ? (
+        <video
+          ref={videoRef}
+          className="h-full w-full object-contain"
+          src={src}
+          poster={poster}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="none"
+          disablePictureInPicture
+          aria-label={alt}
+          onError={() => setFailed(true)}
+        />
+      ) : (
+        /* eslint-disable-next-line @next/next/no-img-element */
+        <img src={poster} alt={alt} className="h-full w-full object-contain" loading="lazy" />
+      )}
+
+      {affordance ? (
+        <span
+          role="button"
+          tabIndex={0}
+          aria-label="شغّل الإشارة"
+          onClick={(e) => playNow(e)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") playNow(e);
+          }}
+          className="absolute inset-0 flex items-center justify-center bg-black/10"
+        >
+          <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-brand-700 shadow-lift ring-1 ring-brand-200">
+            <svg viewBox="0 0 24 24" className="h-5 w-5 translate-x-[1px] fill-current" aria-hidden="true">
+              <path d="M8 5.14v13.72a1 1 0 0 0 1.5.87l11-6.86a1 1 0 0 0 0-1.74l-11-6.86A1 1 0 0 0 8 5.14Z" />
+            </svg>
+          </span>
+        </span>
+      ) : null}
+
+      {affordance && needsTap ? (
+        <span className="pointer-events-none absolute inset-x-2 bottom-2 rounded-lg bg-white/90 px-2 py-1 text-center text-[10px] font-bold text-ink shadow-sm">
+          دوس على الصورة عشان تشوف الحركة
+        </span>
+      ) : null}
+    </div>
+  );
+}
 
 export function SignMedia({
   id,
@@ -24,19 +192,34 @@ export function SignMedia({
   if (media.verified) {
     return (
       <figure className={cn("overflow-hidden rounded-2xl border border-leaf-400/40 bg-white", className)}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={media.src}
-          alt={media.alt}
-          className={cn("w-full bg-surface object-contain", heights[size])}
-          loading="lazy"
-        />
+        {media.videoSrc ? (
+          <SignLoop src={media.videoSrc} poster={media.src} alt={media.alt} className={heights[size]} />
+        ) : (
+          /* eslint-disable-next-line @next/next/no-img-element */
+          <img
+            src={media.src}
+            alt={media.alt}
+            className={cn("w-full bg-surface object-contain", heights[size])}
+            loading="lazy"
+          />
+        )}
         <figcaption className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 text-[11px] text-muted">
           <span className="inline-flex items-center gap-1 font-bold text-leaf-600">
             <DynamicIcon name="shield" className="h-3.5 w-3.5" />
-            صورة موثّقة
+            {media.videoSrc ? "إشارة متحركة موثّقة" : "صورة موثّقة"}
           </span>
-          <span>{media.credit}</span>
+          {media.creditUrl ? (
+            <a
+              href={media.creditUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="underline underline-offset-4 hover:text-brand-700"
+            >
+              {media.credit}
+            </a>
+          ) : (
+            <span>{media.credit}</span>
+          )}
         </figcaption>
       </figure>
     );

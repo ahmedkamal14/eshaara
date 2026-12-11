@@ -205,6 +205,10 @@ export default function SettingsPage() {
             <ul className="mt-2 space-y-2">
               {(mediaConfig.sources || []).map((source) => {
                 const count = Object.values(mediaConfig.verified).filter((v) => v.source === source.key).length;
+                const unit =
+                  count >= 3 && count <= 10
+                    ? source.unitPlural || source.unit || "صورة"
+                    : source.unit || "صورة";
                 return (
                   <li key={source.key} className="text-xs leading-6 text-muted">
                     <a
@@ -215,7 +219,7 @@ export default function SettingsPage() {
                     >
                       {source.name}
                     </a>
-                    <span className="mr-1 text-ink/70"> — {count} صورة</span>
+                    <span className="mr-1 text-ink/70"> — {count} {unit}</span>
                     <span className="block">{source.note}</span>
                     <span className="block text-[11px]">الترخيص: {source.license}</span>
                   </li>

@@ -339,7 +339,7 @@ export function LessonView({ lessonId }: { lessonId: string }) {
         </div>
       </Card>
 
-      <div className="sticky bottom-20 z-20 lg:bottom-4">
+      <div className="z-20 lg:sticky lg:bottom-4">
         <div className="card flex flex-wrap items-center justify-between gap-3 p-3">
           <div className="flex items-center gap-2 text-[11px] text-muted">
             <DynamicIcon name="clock" className="h-4 w-4" />
