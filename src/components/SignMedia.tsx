@@ -8,11 +8,17 @@ import { cn } from "@/lib/utils";
 
 /**
  * حلقة الإشارة.
- * - بتظهر في الشاشة الأول (lazy) وبعدها بنحاول نشغّلها لوحدها.
- * - لو المتصفح رافض التشغيل التلقائي (زي Low Power Mode على iOS) بنعرض زرار تشغيل،
+ * - بتظهر في الشاشة الأول (lazy) لكن مش بتشتغل لوحدها: الفيديو بيبدأ بس لما المستخدم يدوس،
+ *   عشان الصفحات اللي فيها كروت كتير ما تبقاش تقيلة.
+ * - في نفس الوقت فيديو واحد بس بيشتغل؛ دوسة على فيديو توقّف أي فيديو تاني شغال.
+ * - لو التشغيل فشل (زي Low Power Mode على iOS) بنعرض زرار تشغيل،
  *   ودوسة على الصورة بتشغّل الحلقة من غير ما تفتح الكارت.
  * - البوستر هو الصورة الثابتة، فالكارت مش بيبقى فاضي أبدًا.
  */
+
+/* الفيديو الشغال حاليًا على الصفحة، عشان نضمن إن واحد بس بيشتغل في نفس الوقت. */
+let activeVideo: HTMLVideoElement | null = null;
+
 function SignLoop({
   src,
   poster,
@@ -52,34 +58,35 @@ function SignLoop({
     return () => io.disconnect();
   }, []);
 
-  /* بنتابع حالة الفيديو نفسها (مش مجرد محاولة تشغيل واحدة)، عشان لو المتصفح
-     رفض التشغيل التلقائي أو وقّف الحلقة، زرار التشغيل يرجع يظهر. */
+  /* بنتابع حالة الفيديو نفسها عشان زرار التشغيل يظهر ويختفي صح.
+     مفيش تشغيل تلقائي هنا: الفيديو بيبدأ بس من دوسة المستخدم. */
   useEffect(() => {
     if (!visible) return;
     const v = videoRef.current;
     if (!v) return;
-    const sync = () => setPlaying(!v.paused && !v.ended);
+    const sync = () => {
+      const isPlaying = !v.paused && !v.ended;
+      setPlaying(isPlaying);
+      if (!isPlaying && activeVideo === v) activeVideo = null;
+    };
     v.addEventListener("play", sync);
     v.addEventListener("playing", sync);
     v.addEventListener("pause", sync);
     v.addEventListener("ended", sync);
     v.addEventListener("emptied", sync);
     sync();
-    const attempt = v.play();
-    if (attempt && typeof attempt.catch === "function") {
-      attempt.catch(() => {
-        setPlaying(false);
-        setNeedsTap(true);
-      });
-    }
-    const poll = window.setInterval(sync, 400);
     return () => {
       v.removeEventListener("play", sync);
       v.removeEventListener("playing", sync);
       v.removeEventListener("pause", sync);
       v.removeEventListener("ended", sync);
       v.removeEventListener("emptied", sync);
-      window.clearInterval(poll);
+      if (activeVideo === v) activeVideo = null;
+      try {
+        v.pause();
+      } catch {
+        /* متجاهلين: العنصر ممكن يكون اتشال من الصفحة */
+      }
     };
   }, [visible]);
 
@@ -98,10 +105,17 @@ function SignLoop({
       event?.preventDefault();
       event?.stopPropagation();
       const v = videoRef.current;
-      if (!v) return;
+      if (!v) {
+        // لو الفيديو لسه ما اتحمّلش في الشاشة، نظهره عشان الدوسة الجاية تشغّله.
+        setVisible(true);
+        return;
+      }
+      if (activeVideo && activeVideo !== v) activeVideo.pause();
+      activeVideo = v;
       const p = v.play();
       if (p && typeof p.catch === "function") {
         p.catch(() => {
+          if (activeVideo === v) activeVideo = null;
           setPlaying(false);
           setNeedsTap(true);
         });
@@ -132,7 +146,6 @@ function SignLoop({
           className="h-full w-full object-contain"
           src={src}
           poster={poster}
-          autoPlay
           muted
           loop
           playsInline
@@ -155,7 +168,7 @@ function SignLoop({
           onKeyDown={(e) => {
             if (e.key === "Enter" || e.key === " ") playNow(e);
           }}
-          className="absolute inset-0 flex items-center justify-center bg-black/10"
+          className="absolute inset-0 flex items-center justify-center"
         >
           <span className="flex h-11 w-11 items-center justify-center rounded-full bg-white/95 text-brand-700 shadow-lift ring-1 ring-brand-200">
             <svg viewBox="0 0 24 24" className="h-5 w-5 translate-x-[1px] fill-current" aria-hidden="true">
